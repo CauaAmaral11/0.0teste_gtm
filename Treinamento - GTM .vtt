@@ -1,0 +1,5411 @@
+WEBVTT
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/8-0
+00:00:05.696 --> 00:00:06.576
+<v Allyson Santana>And he is.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/9-0
+00:00:08.656 --> 00:00:09.296
+<v Allyson Santana>The morala.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/11-0
+00:00:10.416 --> 00:00:17.100
+<v Allyson Santana>É, gente, esse material aqui,
+ele tem o intuito de conscientizar e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/11-1
+00:00:17.100 --> 00:00:23.882
+<v Allyson Santana>mostrar para vocês boas práticas de uso,
+como utilizar, na verdade,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/11-2
+00:00:23.882 --> 00:00:26.176
+<v Allyson Santana>e boas práticas de uso.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/12-0
+00:00:26.816 --> 00:00:31.180
+<v Allyson Santana>do Time Manager.
+A gente vai passar por algumas coisas que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/12-1
+00:00:31.180 --> 00:00:37.245
+<v Allyson Santana>são bem conceituais aqui e a ideia é que
+como ao longo do tempo vocês consigam ir</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/12-2
+00:00:37.245 --> 00:00:42.496
+<v Allyson Santana>aperfeiçoando o aprendizado de vocês,
+beleza? Então esse é um material</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/14-0
+00:00:42.656 --> 00:00:46.964
+<v Allyson Santana>Voltado para fundamento,
+voltado para quem nunca teve contato com</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/14-1
+00:00:46.964 --> 00:00:51.468
+<v Allyson Santana>o Tag Manager ou quem já teve o contato é
+um contato bem básico, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/13-0
+00:00:50.096 --> 00:00:50.696
+<v Eduardo Arantes>Mm-hmm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/14-2
+00:00:51.468 --> 00:00:56.037
+<v Allyson Santana>Então o que a gente vai estar vendo aqui
+são conceitos de utilização,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/14-3
+00:00:56.037 --> 00:00:58.256
+<v Allyson Santana>navegando ali na interface ali do.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/15-0
+00:00:58.576 --> 00:01:02.042
+<v Allyson Santana>da ferramenta, tá?
+Então esse material é voltado para isso,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/15-1
+00:01:02.042 --> 00:01:04.640
+<v Allyson Santana>belezinha? Qualquer dúvida,
+vocês sinalizem,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/15-2
+00:01:04.640 --> 00:01:08.336
+<v Allyson Santana>levanta a mão que a gente vai falando e
+vai tirando dúvida, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/16-0
+00:01:12.576 --> 00:01:14.736
+<v Allyson Santana>É primeiro ponto.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/17-0
+00:01:15.696 --> 00:01:23.413
+<v Allyson Santana>O Tag Manager, Google Tag Manager.
+Por que que a gente tem que utilizar ele?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/17-1
+00:01:23.413 --> 00:01:25.216
+<v Allyson Santana>Imagina que o site</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/18-0
+00:01:26.176 --> 00:01:29.128
+<v Allyson Santana>Exista lá,
+a gente tem um site e nesse site,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/18-1
+00:01:29.128 --> 00:01:33.915
+<v Allyson Santana>digamos que ele tenha sido feito por um
+desenvolvedor e o time de mídia,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/18-2
+00:01:33.915 --> 00:01:38.112
+<v Allyson Santana>o time de marketing de performance,
+precise entender os sinais,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/18-3
+00:01:38.112 --> 00:01:41.456
+<v Allyson Santana>entender a jornada do usuário dentro
+daquele site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/19-0
+00:01:42.816 --> 00:01:45.856
+<v Allyson Santana>Como é que a gente poderia fazer isso?
+Duas formas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/19-1
+00:01:45.856 --> 00:01:49.949
+<v Allyson Santana>A primeira forma seria com o
+desenvolvedor entrando no código do site</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/19-2
+00:01:49.949 --> 00:01:54.509
+<v Allyson Santana>e acessando o código do site e fazendo as
+implementações que a gente precisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/19-3
+00:01:54.509 --> 00:01:58.016
+<v Allyson Santana>Quais implementações seriam essas?
+Implementação de uma tag</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/20-0
+00:01:58.576 --> 00:02:02.731
+<v Allyson Santana>Global do Analytics,
+implementação de um evento do Analytics,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/20-1
+00:02:02.731 --> 00:02:06.953
+<v Allyson Santana>que consequentemente, posteriormente,
+vai virar uma conversão,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/20-2
+00:02:06.953 --> 00:02:12.045
+<v Allyson Santana>implementação de eventos e conversões do
+Google Ads, conversões otimizadas,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/20-3
+00:02:12.045 --> 00:02:14.256
+<v Allyson Santana>conversões offline do Google Ads.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/21-0
+00:02:14.496 --> 00:02:17.781
+<v Allyson Santana>Conversões e eventos do Meta, Meta Pixel,
+API,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/21-1
+00:02:17.781 --> 00:02:21.694
+<v Allyson Santana>coisas que vocês vão ver um pouquinho
+mais para frente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/21-2
+00:02:21.694 --> 00:02:26.656
+<v Allyson Santana>E existe o Google Tag Manager.
+Eu costumo dizer que o Tag Manager nada</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/21-3
+00:02:26.656 --> 00:02:32.176
+<v Allyson Santana>mais é do que um encurtador de caminho.
+Ele está ali para ser o caminho entre.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/22-0
+00:02:33.056 --> 00:02:37.440
+<v Allyson Santana>O que o web analytics,
+o desenvolvedor web analytics e o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/22-1
+00:02:37.440 --> 00:02:42.361
+<v Allyson Santana>desenvolvedor low code,
+que é aquele cara mais focado no código</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/22-2
+00:02:42.361 --> 00:02:42.976
+<v Allyson Santana>do site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/23-0
+00:02:44.176 --> 00:02:48.024
+<v Allyson Santana>O Web Analytics,
+no caso que faz o que a gente faz,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/23-1
+00:02:48.024 --> 00:02:52.612
+<v Allyson Santana>ele vai ter acesso ao Google Tag Manager
+e, consequentemente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/23-2
+00:02:52.612 --> 00:02:58.384
+<v Allyson Santana>com o código do Google Tag Manager,
+que é o que a gente está chamando aqui de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/23-3
+00:02:58.384 --> 00:02:58.976
+<v Allyson Santana>snippet.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/24-0
+00:02:59.776 --> 00:03:02.668
+<v Allyson Santana>Com esse código implementado dentro do
+site,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/24-1
+00:03:02.668 --> 00:03:07.552
+<v Allyson Santana>a gente vai conseguir fazer o que o
+desenvolvedor conseguiria de forma mais</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/24-2
+00:03:07.552 --> 00:03:10.508
+<v Allyson Santana>simples.
+A gente vai conseguir implementar as</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/24-3
+00:03:10.508 --> 00:03:14.750
+<v Allyson Santana>coisas, as informações,
+o que a gente precisa que o desenvolvedor</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/24-4
+00:03:14.750 --> 00:03:15.456
+<v Allyson Santana>implemente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/25-0
+00:03:15.776 --> 00:03:19.062
+<v Allyson Santana>De forma mais simples e de forma mais
+direta. Qual é a diferença?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/25-1
+00:03:19.062 --> 00:03:22.796
+<v Allyson Santana>A diferença é que o desenvolvedor
+implementaria direto no código e a gente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/25-2
+00:03:22.796 --> 00:03:25.136
+<v Allyson Santana>vai estar utilizando uma ferramenta para
+isso.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/26-0
+00:03:26.336 --> 00:03:29.956
+<v Allyson Santana>E o desenvolvedor,
+a gente sabe que hora de desenvolvedor,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/26-1
+00:03:29.956 --> 00:03:33.760
+<v Allyson Santana>sprint de desenvolvedor é muito mais
+apertado do que a nossa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/26-2
+00:03:33.760 --> 00:03:38.730
+<v Allyson Santana>A gente tem um desenvolvedor que tem 1 o
+volume muito maior de demandas do que o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/26-3
+00:03:38.730 --> 00:03:43.576
+<v Allyson Santana>nosso e sprint muito mais apertado e
+também mais caro. Venhamos e convenhamos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/27-0
+00:03:44.336 --> 00:03:48.099
+<v Allyson Santana>Beleza? Então,
+o que é que a gente consegue ter aqui sem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/27-1
+00:03:48.099 --> 00:03:52.259
+<v Allyson Santana>depender do desenvolvedor?
+A gente vai conseguir ter acesso ao</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/27-2
+00:03:52.259 --> 00:03:55.758
+<v Allyson Santana>código direto do site,
+tendo o snippet implementado,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/27-3
+00:03:55.758 --> 00:03:59.256
+<v Allyson Santana>a gente vai mostrar o que é o snippet do
+código, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/28-0
+00:03:59.776 --> 00:04:04.159
+<v Allyson Santana>No código do Tag Manager,
+a gente vai conseguir fazer as alterações,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/28-1
+00:04:04.159 --> 00:04:07.334
+<v Allyson Santana>aplicações,
+integrações e implementações de forma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/28-2
+00:04:07.334 --> 00:04:12.351
+<v Allyson Santana>mais rápida. E é um ambiente seguro,
+porque se a gente pega o código do site e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/28-3
+00:04:12.351 --> 00:04:14.256
+<v Allyson Santana>deixa na mão de quem não sabe.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/29-0
+00:04:16.256 --> 00:04:20.402
+<v Allyson Santana>Pode dar problema, tá?
+Então a ideia é que o Tag Manager seja um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/29-1
+00:04:20.402 --> 00:04:23.911
+<v Allyson Santana>ambiente mais seguro, seja mais intuitivo,
+mais claro,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/29-2
+00:04:23.911 --> 00:04:28.949
+<v Allyson Santana>precisa ter propriedade para estar dentro
+dele, porque não é Terra de ninguém,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/29-3
+00:04:28.949 --> 00:04:30.416
+<v Allyson Santana>não é Terra sem lei que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/30-0
+00:04:30.496 --> 00:04:33.434
+<v Allyson Santana>Todo mundo chega e mexe e faz o que quer,
+tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/30-1
+00:04:33.434 --> 00:04:36.819
+<v Allyson Santana>Então a ideia é que a pessoa que vai
+estar operando,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/30-2
+00:04:36.819 --> 00:04:41.864
+<v Allyson Santana>que vai estar dentro do tag manager,
+entenda minimamente o que é que vai estar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/30-3
+00:04:41.864 --> 00:04:44.993
+<v Allyson Santana>fazendo,
+mas saiba como é o que impacto ele pode</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/30-4
+00:04:44.993 --> 00:04:45.376
+<v Allyson Santana>gerar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/31-0
+00:04:45.536 --> 00:04:48.976
+<v Allyson Santana>com as alterações e publicações dentro
+dele, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/32-0
+00:04:53.816 --> 00:04:54.336
+<v Allyson Santana>Billies.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/33-0
+00:04:56.576 --> 00:04:58.096
+<v Allyson Santana>O que a gente vai falar aqui agora?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/34-0
+00:04:59.056 --> 00:05:00.416
+<v Allyson Santana>a gente tem uma estrutura</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/35-0
+00:05:03.056 --> 00:05:06.496
+<v Allyson Santana>É, não vou chamar de organizacional,
+mas uma estrutura.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/36-0
+00:05:09.136 --> 00:05:11.616
+<v Allyson Santana>Dentro do tag manager, onde a gente tem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/37-0
+00:05:12.736 --> 00:05:17.521
+<v Allyson Santana>a conta,
+a gente tem um container e a gente tem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/37-1
+00:05:17.521 --> 00:05:19.016
+<v Allyson Santana>workspaces, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/38-0
+00:05:20.176 --> 00:05:24.431
+<v Allyson Santana>Hoje,
+aqui no nosso projeto que nós estamos,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/38-1
+00:05:24.431 --> 00:05:30.576
+<v Allyson Santana>nós trabalhamos com uma conta 360.
+A conta 360 é uma conta paga.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/39-0
+00:05:32.016 --> 00:05:37.257
+<v Allyson Santana>onde o cliente paga por essa conta e a
+gente tem os acessos e a gente opera</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/39-1
+00:05:37.257 --> 00:05:42.015
+<v Allyson Santana>dentro da conta do cliente.
+Existem situações onde vocês podem criar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/39-2
+00:05:42.015 --> 00:05:47.255
+<v Allyson Santana>uma conta e dar acesso ao cliente.
+E aí o cliente vai estar operando dentro</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/39-3
+00:05:47.255 --> 00:05:48.496
+<v Allyson Santana>daquela conta ali.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/40-0
+00:05:49.936 --> 00:05:52.496
+<v Allyson Santana>É, existe situações onde.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/41-0
+00:05:53.616 --> 00:05:57.830
+<v Allyson Santana>Essa conta vai ser administrada pelo
+cliente ou essa conta pode ser</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/41-1
+00:05:57.830 --> 00:06:02.973
+<v Allyson Santana>administrada pela agência e mais pessoas,
+outras agências também podem ter acesso.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/41-2
+00:06:02.973 --> 00:06:07.558
+<v Allyson Santana>Não existe nada escrito em pedra,
+mas o que existe é a necessidade de ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/41-3
+00:06:07.558 --> 00:06:10.656
+<v Allyson Santana>uma governança para a organização desse
+ambiente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/42-0
+00:06:11.856 --> 00:06:12.416
+<v Allyson Santana>The OKC.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/43-0
+00:06:13.456 --> 00:06:17.045
+<v Allyson Santana>Só para vocês terem ideia,
+se alguém tem acesso a uma conta,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/43-1
+00:06:17.045 --> 00:06:21.515
+<v Allyson Santana>não necessariamente tem ao container,
+mas se alguém tem acesso a conta e ao</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/43-2
+00:06:21.515 --> 00:06:25.045
+<v Allyson Santana>container e não tem conhecimento do que
+fazer e como fazer,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/43-3
+00:06:25.045 --> 00:06:28.456
+<v Allyson Santana>pode muito bem implementar coisas erradas,
+derrubar site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/44-0
+00:06:28.816 --> 00:06:32.472
+<v Allyson Santana>Implementar vírus dentro de sites, enfim,
+tá? Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/44-1
+00:06:32.472 --> 00:06:37.783
+<v Allyson Santana>do mesmo jeito que existe conhecimento
+para o bem, existe para o mal. Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/44-2
+00:06:37.783 --> 00:06:42.197
+<v Allyson Santana>bastante cuidado quando conceder acesso,
+quando remover acesso,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/44-3
+00:06:42.197 --> 00:06:43.576
+<v Allyson Santana>porque pode existir.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/45-0
+00:06:43.936 --> 00:06:48.576
+<v Allyson Santana>Conexões e pias conectadas nesses
+contêineres, fazendo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/45-1
+00:06:48.576 --> 00:06:55.536
+<v Allyson Santana>fazendo é monitoramento ou algo do tipo,
+tá? Então bastante cuidado a questão da é.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/46-0
+00:06:57.176 --> 00:07:01.968
+<v Allyson Santana>Governança, beleza? Então,
+na estrutura de governança do Tag Manager</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/46-1
+00:07:01.968 --> 00:07:06.134
+<v Allyson Santana>a gente tem conta, tá?
+Onde dentro dessa conta eu posso ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/46-2
+00:07:06.134 --> 00:07:11.967
+<v Allyson Santana>vários containers, eu vou ter o container,
+onde dentro desse container eu posso ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/46-3
+00:07:11.967 --> 00:07:13.216
+<v Allyson Santana>alguns workspaces.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/47-0
+00:07:14.256 --> 00:07:19.490
+<v Allyson Santana>Na conta 360 porque eu toquei no 360
+porque na conta 360 que é a conta que nós</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/47-1
+00:07:19.490 --> 00:07:24.194
+<v Allyson Santana>operamos desse cliente que cá estamos
+hoje é a gente pode criar alguns</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/47-2
+00:07:24.194 --> 00:07:24.856
+<v Allyson Santana>workspace.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/48-0
+00:07:26.016 --> 00:07:29.056
+<v Allyson Santana>Na conta standard,
+a gente só consegue criar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/49-0
+00:07:30.416 --> 00:07:35.096
+<v Allyson Santana>Dois workspaces, tá?
+São dois workspaces e um default.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/50-0
+00:07:36.016 --> 00:07:42.350
+<v Allyson Santana>No 360 a gente tem um default e eu não
+vou arriscar agora dizer quantos são,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/50-1
+00:07:42.350 --> 00:07:48.765
+<v Allyson Santana>mas eu já vi alguns workspaces aí com
+alguns containers com 4 ou 5 workspaces</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/50-2
+00:07:48.765 --> 00:07:50.656
+<v Allyson Santana>criados. Beleza? Então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/51-0
+00:07:51.296 --> 00:07:53.696
+<v Allyson Santana>Essa estrutura eu vou mostrar aqui para
+vocês.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/52-0
+00:07:57.456 --> 00:07:58.656
+<v Allyson Santana>uma estrutura</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/53-0
+00:08:03.016 --> 00:08:03.856
+<v Allyson Santana>De conta?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/54-0
+00:08:05.616 --> 00:08:05.776
+<v Allyson Santana>E.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/55-0
+00:08:11.816 --> 00:08:14.625
+<v Allyson Santana>Containers, tá? Então aqui, ó,
+por um exemplo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/55-1
+00:08:14.625 --> 00:08:16.656
+<v Allyson Santana>vocês estão vendo meu tag manager?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/56-0
+00:08:19.536 --> 00:08:20.816
+<v Eduardo Arantes>Não, só o PowerPoint.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/57-0
+00:08:20.016 --> 00:08:21.616
+<v Karlla Lana>Não, só o slide.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/58-0
+00:08:21.376 --> 00:08:22.656
+<v Cau&#227; Amaral>No, it's all perfect.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/59-0
+00:08:26.016 --> 00:08:26.656
+<v Allyson Santana>Deixa eu ver aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/60-0
+00:08:26.256 --> 00:08:28.256
+<v Eduardo Arantes>Você compartilha a janela?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/61-0
+00:08:28.496 --> 00:08:28.896
+<v Allyson Santana>Four.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/62-0
+00:08:34.656 --> 00:08:35.856
+<v Eduardo Arantes>Aí, agora sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/63-0
+00:08:36.496 --> 00:08:36.896
+<v Allyson Santana>Bill Bill.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/64-0
+00:08:39.256 --> 00:08:42.416
+<v Allyson Santana>Então vocês estão vendo aqui o meu minha
+estrutura de conta, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/65-0
+00:08:44.816 --> 00:08:48.800
+<v Allyson Santana>Onde eu tenho 3 contas,
+aqui tem uma conta Banco PAN,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/65-1
+00:08:48.800 --> 00:08:52.856
+<v Allyson Santana>eu tenho uma conta BTG e tenho uma conta
+de arquivo 4.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/66-0
+00:08:53.856 --> 00:08:59.493
+<v Allyson Santana>Tá? Dentro dessas pontas,
+eu tenho apenas uma que é 360. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/66-1
+00:08:59.493 --> 00:09:04.176
+<v Allyson Santana>Dentro dessas pontas,
+eu posso ter vários containers.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/67-0
+00:09:05.256 --> 00:09:10.225
+<v Allyson Santana>Não existe um limite pré-estabelecido, tá?
+O que existe é um limite mental onde você</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/67-1
+00:09:10.225 --> 00:09:14.959
+<v Allyson Santana>tem que saber para que é cada container,
+então recomenda-se que o container seja</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/67-2
+00:09:14.959 --> 00:09:17.531
+<v Allyson Santana>criado quando de fato existe a
+necessidade.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/67-3
+00:09:17.531 --> 00:09:21.096
+<v Allyson Santana>Eu vou criar um container para cada LP,
+realmente é preciso?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/69-0
+00:09:22.656 --> 00:09:25.423
+<v Allyson Santana>Então é preciso ser feito um estudo e
+entender,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/69-1
+00:09:25.423 --> 00:09:29.053
+<v Allyson Santana>será que algum container que a gente já
+tem criado não atenda,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/68-0
+00:09:28.936 --> 00:09:29.296
+<v Eduardo Arantes>Mhm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/69-2
+00:09:29.053 --> 00:09:32.742
+<v Allyson Santana>essa nova LP que vai subir? Então,
+bastante atenção a isso, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/69-3
+00:09:32.742 --> 00:09:37.467
+<v Allyson Santana>A gente só consegue criar containers se a
+gente tiver um acesso específico dentro</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/69-4
+00:09:37.467 --> 00:09:38.216
+<v Allyson Santana>de uma conta.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/70-0
+00:09:39.856 --> 00:09:44.115
+<v Allyson Santana>Se eu tiver acesso a uma conta onde eu
+consiga criar container,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/70-1
+00:09:44.115 --> 00:09:49.439
+<v Allyson Santana>eu consigo adicionar um novo. Caso não,
+vai aparecer para mim dessa forma aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/70-2
+00:09:49.439 --> 00:09:52.832
+<v Allyson Santana>Dentro dessa conta,
+eu consigo criar novas contas,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/70-3
+00:09:52.832 --> 00:09:54.096
+<v Allyson Santana>mas eu não consigo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/71-0
+00:09:54.256 --> 00:09:59.967
+<v Allyson Santana>Desculpa, eu consigo criar novas contas,
+mas dentro dessa conta eu não consigo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/71-1
+00:09:59.967 --> 00:10:02.496
+<v Allyson Santana>criar container, tá? Diferentemente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/72-0
+00:10:05.936 --> 00:10:06.896
+<v Allyson Santana>acessar aqui da limbo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/73-0
+00:10:12.456 --> 00:10:13.616
+<v Allyson Santana>Digamos que.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/74-0
+00:10:16.336 --> 00:10:17.456
+<v Allyson Santana>entrar aqui na nossa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/75-0
+00:10:24.096 --> 00:10:26.934
+<v Allyson Santana>Na nossa conta,
+essa é uma conta que eu criei,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/75-1
+00:10:26.934 --> 00:10:29.893
+<v Allyson Santana>uma conta de teste dentro do e-mail da
+Lima, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/75-2
+00:10:29.893 --> 00:10:34.784
+<v Allyson Santana>E aqui eu tenho acesso de administrador,
+eu consigo criar um novo container, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/75-3
+00:10:34.784 --> 00:10:37.682
+<v Allyson Santana>Então,
+se porventura recebemos uma solicitação,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/75-4
+00:10:37.682 --> 00:10:39.976
+<v Allyson Santana>não tem, é um site novo que vai subir.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/77-0
+00:10:40.256 --> 00:10:43.020
+<v Allyson Santana>Gente,
+vamos receber a demanda aqui para essa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/77-1
+00:10:43.020 --> 00:10:46.204
+<v Allyson Santana>solicitação,
+a gente vai precisar criar um contêiner</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/77-2
+00:10:46.204 --> 00:10:50.229
+<v Allyson Santana>novo, tá? Vai precisar mesmo.
+Foi avaliado a situação e não existe</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/77-3
+00:10:50.229 --> 00:10:54.794
+<v Allyson Santana>nenhum outro que possa ser aproveitado
+para essa situação. Não, não existe.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/77-4
+00:10:54.794 --> 00:10:56.536
+<v Allyson Santana>Vamos precisar criar um novo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/78-0
+00:10:57.216 --> 00:11:01.229
+<v Allyson Santana>Existem dois caminhos,
+ou a gente pede acesso para criar,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/78-1
+00:11:01.229 --> 00:11:05.035
+<v Allyson Santana>ou solicita que o cliente faça a criação
+do container,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/78-2
+00:11:05.035 --> 00:11:08.633
+<v Allyson Santana>sinalize qual seria e nos dê acesso.
+Beleza? Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/78-3
+00:11:08.633 --> 00:11:12.576
+<v Allyson Santana>nesta conta eu tenho acesso para poder
+criar containers.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/79-0
+00:11:14.016 --> 00:11:16.576
+<v Allyson Santana>tá? Então essa seria a estrutura de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/80-0
+00:11:18.016 --> 00:11:23.376
+<v Allyson Santana>conta container e agora vamos ver o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/81-0
+00:11:26.336 --> 00:11:27.776
+<v Allyson Santana>e agora vamos ver o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/84-0
+00:11:36.096 --> 00:11:40.554
+<v Allyson Santana>dentro do container?
+O que é que a gente tem de workspace?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/84-1
+00:11:40.554 --> 00:11:41.536
+<v Allyson Santana>Beleza? Então</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/85-0
+00:11:42.736 --> 00:11:47.296
+<v Allyson Santana>Acessei minha conta, padronização,
+time de WA, acessei o meu container.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/86-0
+00:11:49.696 --> 00:11:53.136
+<v Allyson Santana>Eu vou ter alguns workspaces para poder
+trabalhar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/87-0
+00:11:54.336 --> 00:11:56.096
+<v Allyson Santana>Nesse aqui a gente não tem nenhum criado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/88-0
+00:12:00.416 --> 00:12:03.936
+<v Allyson Santana>a gente vai trazer algumas coisas para cá
+ainda vou acessar o do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/89-0
+00:12:05.856 --> 00:12:07.016
+<v Allyson Santana>que a gente vai subir</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/90-0
+00:12:11.496 --> 00:12:15.717
+<v Allyson Santana>Vai subir em Uruguai.
+Então a gente tem aqui dentro do nosso</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/90-1
+00:12:15.717 --> 00:12:21.184
+<v Allyson Santana>container, a gente tem esse ambiente.
+Esse ambiente aqui é o que a gente chama</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/90-2
+00:12:21.184 --> 00:12:25.543
+<v Allyson Santana>de workspace. Área de trabalho.
+Dentro dessa área de trabalho,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/90-3
+00:12:25.543 --> 00:12:28.656
+<v Allyson Santana>a gente tem essas alterações aqui
+pendentes.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/91-0
+00:12:29.056 --> 00:12:33.123
+<v Allyson Santana>Tá alterações pendentes de publicação,
+que é uma publicação,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/91-1
+00:12:33.123 --> 00:12:34.656
+<v Allyson Santana>uma subida em produção.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/92-0
+00:12:36.256 --> 00:12:41.010
+<v Allyson Santana>Nosso site está em produção,
+esse container está implementado no site</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/92-1
+00:12:41.010 --> 00:12:46.715
+<v Allyson Santana>e a gente vai precisar subir isso aqui em
+produção para que tudo esteja funcionando</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/92-2
+00:12:46.715 --> 00:12:49.703
+<v Allyson Santana>dentro do site.
+A Allyson Santana não subi,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/92-3
+00:12:49.703 --> 00:12:51.536
+<v Allyson Santana>está pendente aqui e agora?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/93-0
+00:12:51.616 --> 00:12:53.136
+<v Allyson Santana>E agora não tem nada funcionando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/94-0
+00:12:54.896 --> 00:12:58.029
+<v Allyson Santana>O que é que está funcionando no ambiente
+de teste?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/94-1
+00:12:58.029 --> 00:13:03.127
+<v Allyson Santana>Se eu chegar aqui e fizer uma depuração,
+a gente vai encontrar o ambiente de teste</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/94-2
+00:13:03.127 --> 00:13:04.416
+<v Allyson Santana>e aí vamos conseguir.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/95-0
+00:13:06.016 --> 00:13:10.181
+<v Allyson Santana>Vamos conseguir ver tudo isso aqui
+disparando. Alisson,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/95-1
+00:13:10.181 --> 00:13:14.940
+<v Allyson Santana>mas vai chegar lá no GA?
+As coisas de teste não vão chegar, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/95-2
+00:13:14.940 --> 00:13:17.616
+<v Allyson Santana>Não chega porque não está publicado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/96-0
+00:13:18.776 --> 00:13:22.906
+<v Allyson Santana>Beleza?
+Então isso aqui é uma área de trabalho,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/96-1
+00:13:22.906 --> 00:13:28.756
+<v Allyson Santana>isso aqui é um workspace.
+E aí vamos falar um pouquinho agora sobre</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/96-2
+00:13:28.756 --> 00:13:32.972
+<v Allyson Santana>o formato,
+como a gente se organiza dentro de um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/96-3
+00:13:32.972 --> 00:13:34.176
+<v Allyson Santana>workspace, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/97-0
+00:13:35.536 --> 00:13:40.165
+<v Allyson Santana>A gente falou sobre o workspace e viu ali
+a área onde as coisas acontecem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/97-1
+00:13:40.165 --> 00:13:44.732
+<v Allyson Santana>A gente viu que tem algumas alterações
+ali que precisam ser enviadas, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/97-2
+00:13:44.732 --> 00:13:48.496
+<v Allyson Santana>E aí a gente vamos tocar um pouquinho no
+assunto aqui sobre.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/98-0
+00:13:50.736 --> 00:13:55.450
+<v Allyson Santana>A criação de workspaces,
+importante para que a gente mantenha um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/98-1
+00:13:55.450 --> 00:13:59.511
+<v Allyson Santana>ambiente de trabalho, vou falar tranquilo,
+entre aspas,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/98-2
+00:13:59.511 --> 00:14:03.136
+<v Allyson Santana>para que nenhuma alteração atropele outra.
+Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/99-0
+00:14:04.656 --> 00:14:05.136
+<v Allyson Santana>É.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/100-0
+00:14:07.216 --> 00:14:11.910
+<v Allyson Santana>Nesse aqui, a gente tem apenas um default.
+Esse default vai ser sempre criado,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/100-1
+00:14:11.910 --> 00:14:15.653
+<v Allyson Santana>por padrão ele já vem em default.
+E como aqui vocês podem ver,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/100-2
+00:14:15.653 --> 00:14:19.456
+<v Allyson Santana>a gente só consegue criar mais dois áreas
+de trabalho. Por quê?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/100-3
+00:14:19.456 --> 00:14:21.416
+<v Allyson Santana>Porque essa é uma conta standard.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/101-0
+00:14:22.016 --> 00:14:27.878
+<v Allyson Santana>Não é uma conta paga.
+Então digamos que Kauan está fazendo uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/101-1
+00:14:27.878 --> 00:14:30.576
+<v Allyson Santana>alteração no site de Uruguai.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/102-0
+00:14:32.496 --> 00:14:34.976
+<v Allyson Santana>Está implementando alguns tags do Meta
+Edge.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/103-0
+00:14:36.016 --> 00:14:41.080
+<v Allyson Santana>A Carla vai precisar receber uma
+solicitação onde ela vai precisar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/103-1
+00:14:41.080 --> 00:14:47.202
+<v Allyson Santana>implementar algumas tags do Google Ads ou
+vai precisar fazer uma operação do GA4</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/103-2
+00:14:47.202 --> 00:14:51.056
+<v Allyson Santana>enfim. O que é que seria feito?
+Deveria ser feito.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/104-0
+00:14:51.456 --> 00:14:53.216
+<v Allyson Santana>A criação de um workspace.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/105-0
+00:14:54.416 --> 00:14:58.912
+<v Allyson Santana>Carla chegaria e criaria um workspace,
+a Carla criaria outro workspace, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/105-1
+00:14:58.912 --> 00:15:01.336
+<v Allyson Santana>Vou mostrar aqui para vocês como ficaria.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/106-0
+00:15:03.616 --> 00:15:06.976
+<v Allyson Santana>E aqui,
+escolher espaço de trabalho e aqui, oh.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/107-0
+00:15:08.736 --> 00:15:12.902
+<v Allyson Santana>E aqui eu poderia dar um nome, tá?
+Por padrão, geralmente eu coloco o nome.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/107-1
+00:15:12.902 --> 00:15:16.191
+<v Allyson Santana>Como a gente está operando dentro da
+ferramenta do cliente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/107-2
+00:15:16.191 --> 00:15:20.576
+<v Allyson Santana>eu quero sinalizar que aquela foi uma
+alteração da Lima, então eu coloco LCGBR.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/108-0
+00:15:24.896 --> 00:15:30.941
+<v Allyson Santana>E aqui eu coloco, geralmente eu coloco,
+gosto de colocar o nome da task do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/108-1
+00:15:30.941 --> 00:15:35.374
+<v Allyson Santana>clickup. Então,
+digamos que seria é inclusão, é pixel,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/108-2
+00:15:35.374 --> 00:15:35.776
+<v Allyson Santana>meta.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/109-0
+00:15:36.896 --> 00:15:42.016
+<v Allyson Santana>Aí eu boto o ID do Pixel, está aqui,
+eu posso colocar uma breve descrição.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/110-0
+00:15:43.176 --> 00:15:46.976
+<v Allyson Santana>Qualquer coisa, sei lá, é, fui solicitado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/111-0
+00:15:48.176 --> 00:15:50.256
+<v Allyson Santana>Para o que o pixel.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/112-0
+00:15:51.696 --> 00:15:52.816
+<v Allyson Santana>Disparasse.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/113-0
+00:15:54.096 --> 00:15:56.256
+<v Allyson Santana>Apenas na página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/114-0
+00:15:57.456 --> 00:15:59.817
+<v Allyson Santana>XXX.
+Não quero que ele não está disparando em</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/114-1
+00:15:59.817 --> 00:16:02.332
+<v Allyson Santana>tudo, ele está disparando somente isso.
+Por quê?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/114-2
+00:16:02.332 --> 00:16:06.027
+<v Allyson Santana>Porque geralmente um Pixel ele tem que
+disparar de forma global. Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/114-3
+00:16:06.027 --> 00:16:09.876
+<v Allyson Santana>se existe alguma peculiaridade na
+implementação, coloca aqui e deixa aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/114-4
+00:16:09.876 --> 00:16:11.056
+<v Allyson Santana>Por quê? Porque depois.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/115-0
+00:16:12.496 --> 00:16:15.859
+<v Allyson Santana>A gente vai conseguir visualizar isso nas
+versões, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/115-1
+00:16:15.859 --> 00:16:20.872
+<v Allyson Santana>Então a gente vai conseguir ter aqui o
+nome da versão, se teve alguma informação,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/115-2
+00:16:20.872 --> 00:16:24.478
+<v Allyson Santana>descrição, tá vendo?
+Então tudo isso a gente vai conseguir</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/115-3
+00:16:24.478 --> 00:16:25.456
+<v Allyson Santana>visualizar aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/116-0
+00:16:26.776 --> 00:16:27.376
+<v Allyson Santana>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/117-0
+00:16:29.296 --> 00:16:31.216
+<v Allyson Santana>Uma dúvida, gente, sobre o workspace.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/118-0
+00:16:34.296 --> 00:16:35.536
+<v Allyson Santana>Beleza, então vamos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/120-0
+00:16:34.976 --> 00:16:35.776
+<v Eduardo Arantes>Por enquanto de boa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/119-0
+00:16:35.056 --> 00:16:35.696
+<v Cau&#227; Amaral>Tranquilo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/121-0
+00:16:36.496 --> 00:16:36.976
+<v Allyson Santana>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/122-0
+00:16:39.536 --> 00:16:42.711
+<v Allyson Santana>É,
+aqui agora a gente vai falar um pouquinho</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/122-1
+00:16:42.711 --> 00:16:46.096
+<v Allyson Santana>sobre as sessões, tá? Tag, acionador,
+variável.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/123-0
+00:16:47.376 --> 00:16:47.816
+<v Allyson Santana>Take a tag.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/124-0
+00:16:49.296 --> 00:16:52.896
+<v Allyson Santana>Tag é um meio de você enviar alguma coisa
+para algum lugar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/125-0
+00:16:54.016 --> 00:16:59.044
+<v Allyson Santana>Então eu vou ter uma tag de configuração.
+Nessa tag de configuração eu vou passar o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/125-1
+00:16:59.044 --> 00:17:03.533
+<v Allyson Santana>que? Posso passar um send page view true,
+que é aquilo que a gente já viu.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/125-2
+00:17:03.533 --> 00:17:08.142
+<v Allyson Santana>Posso passar um send page view false.
+Então é uma tag de configuração e essa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/125-3
+00:17:08.142 --> 00:17:10.416
+<v Allyson Santana>configuração é de que? É do Analytics.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/126-0
+00:17:10.656 --> 00:17:14.336
+<v Allyson Santana>É uma tag de pixel. Pixel de quê? Do meta.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/127-0
+00:17:15.416 --> 00:17:20.628
+<v Allyson Santana>Beta pixel, meta API, é do TikTok,
+ela é de pixel, ela é de evento,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/127-1
+00:17:20.628 --> 00:17:25.302
+<v Allyson Santana>ela é de conversão, ela é de LinkedIn.
+O que é que é? Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/127-2
+00:17:25.302 --> 00:17:30.896
+<v Allyson Santana>uma tag em tese sempre vai estar enviando
+a informação para algum lugar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/128-0
+00:17:32.136 --> 00:17:36.576
+<v Allyson Santana>Pode até ser para dentro do container
+para que a gente utilize de outra forma.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/129-0
+00:17:37.616 --> 00:17:40.256
+<v Allyson Santana>Mas ela vai sempre enviar informação para
+algum lugar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/130-0
+00:17:41.296 --> 00:17:41.536
+<v Allyson Santana>Yeah.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/131-0
+00:17:43.376 --> 00:17:46.898
+<v Allyson Santana>O que é um acionador?
+O acionador é aquilo que faz a nossa tag</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/131-1
+00:17:46.898 --> 00:17:47.456
+<v Allyson Santana>funcionar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/132-0
+00:17:49.296 --> 00:17:53.700
+<v Allyson Santana>O acionador é o que vai dar movimento
+para que a tag da gente chegue onde ela</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/132-1
+00:17:53.700 --> 00:17:56.805
+<v Allyson Santana>precisa chegar.
+Se ela vai direcionar a informação que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/132-2
+00:17:56.805 --> 00:17:59.684
+<v Allyson Santana>está sendo disparada para uma ferramenta
+de mídia,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/132-3
+00:17:59.684 --> 00:18:02.732
+<v Allyson Santana>se ela vai disparar para uma ferramenta
+de analytics,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/132-4
+00:18:02.732 --> 00:18:05.216
+<v Allyson Santana>se ela vai disparar para um banco de
+dados.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/133-0
+00:18:07.536 --> 00:18:10.909
+<v Allyson Santana>Se não tem acionador,
+dificilmente uma tag vai disparar. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/133-1
+00:18:10.909 --> 00:18:13.296
+<v Allyson Santana>Na verdade uma tag não dispara sem
+acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/134-0
+00:18:14.656 --> 00:18:19.466
+<v Allyson Santana>Existe uma situação onde ela dispara,
+mas aí é consequenciamente de tag e aí</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/134-1
+00:18:19.466 --> 00:18:24.088
+<v Allyson Santana>ela é de toda forma ela existe outra tag
+que precisa de um acionador, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/134-2
+00:18:24.088 --> 00:18:26.336
+<v Allyson Santana>Então é quando uma depende de outra.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/135-0
+00:18:27.496 --> 00:18:32.256
+<v Allyson Santana>Beleza? Então, tag, envia alguma coisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/136-0
+00:18:33.376 --> 00:18:34.096
+<v Allyson Santana>Acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/137-0
+00:18:35.296 --> 00:18:40.264
+<v Allyson Santana>Faz alguma coisa, disparar e variável,
+variável coleta a informação.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/137-1
+00:18:40.264 --> 00:18:44.152
+<v Allyson Santana>Eu gosto de colocar sempre aqui tag envia,
+acionador,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/137-2
+00:18:44.152 --> 00:18:49.768
+<v Allyson Santana>faz enviar e variável sempre coleta.
+Sempre bota na cabeça que a variável vai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/137-3
+00:18:49.768 --> 00:18:51.856
+<v Allyson Santana>estar coletando alguma coisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/138-0
+00:18:53.376 --> 00:18:58.251
+<v Allyson Santana>seja variável de JavaScript personalizado,
+seja variável de cookie,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/138-1
+00:18:58.251 --> 00:19:03.412
+<v Allyson Santana>seja variável de camada de dados,
+ela vai coletar alguma coisa de algum</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/138-2
+00:19:03.412 --> 00:19:07.856
+<v Allyson Santana>lugar. Então, por exemplo,
+eu tenho uma variável que se chama</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/139-0
+00:19:10.336 --> 00:19:15.736
+<v Allyson Santana>page URL a minha variável se chama page
+URL o que é que essa variável tá fazendo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/139-1
+00:19:15.736 --> 00:19:20.803
+<v Allyson Santana>ela tá pegando a informação da minha URL
+e tá armazenando armazenando aonde</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/139-2
+00:19:20.803 --> 00:19:24.736
+<v Allyson Santana>Alisson em lugar nenhum por enquanto
+dentro do Tag Manager</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/140-0
+00:19:24.856 --> 00:19:29.528
+<v Allyson Santana>Para que a gente utilize em algum lugar.
+Como eu vou utilizar essa variável,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/140-1
+00:19:29.528 --> 00:19:32.562
+<v Allyson Santana>eu posso usá-la dentro de uma tag como
+parâmetro.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/140-2
+00:19:32.562 --> 00:19:35.838
+<v Allyson Santana>Eu posso utilizá-la como filtro para o
+meu acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/140-3
+00:19:35.838 --> 00:19:39.296
+<v Allyson Santana>Eu posso utilizar uma variável dentro de
+outra variável.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/141-0
+00:19:40.016 --> 00:19:43.791
+<v Allyson Santana>Então, por exemplo, eu pego uma,
+eu pego o meu page URL,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/141-1
+00:19:43.791 --> 00:19:48.625
+<v Allyson Santana>é uma variável que já está pronta, pronta,
+desculpa, ela já está pronta.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/141-2
+00:19:48.625 --> 00:19:52.730
+<v Allyson Santana>É uma variável que a gente chama de
+variável incorporada, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/141-3
+00:19:52.730 --> 00:19:55.975
+<v Allyson Santana>Você só precisa ativar ela,
+se eu não me engano,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/141-4
+00:19:55.975 --> 00:19:57.696
+<v Allyson Santana>o page URL já vem ativado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/142-0
+00:19:58.016 --> 00:20:02.651
+<v Allyson Santana>Mas, por exemplo, click ID, click class.
+Essas são variáveis incorporadas também,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/142-1
+00:20:02.651 --> 00:20:04.176
+<v Allyson Santana>que você só precisa ativar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/143-0
+00:20:05.376 --> 00:20:09.007
+<v Allyson Santana>Se na ação do usuário,
+seja de visualização de página,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/143-1
+00:20:09.007 --> 00:20:12.242
+<v Allyson Santana>seja de clique, na interação do usuário,
+se ele,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/143-2
+00:20:12.242 --> 00:20:16.203
+<v Allyson Santana>se essa informação está disponível,
+a variável vai coletar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/143-3
+00:20:16.203 --> 00:20:21.022
+<v Allyson Santana>Existem as variáveis personalizadas,
+que são aquelas que a gente costuma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/143-4
+00:20:21.022 --> 00:20:21.616
+<v Allyson Santana>utilizar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/145-0
+00:20:22.576 --> 00:20:28.398
+<v Allyson Santana>para envio para as ferramentas.
+E aí essas variáveis personalizadas podem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/145-1
+00:20:28.398 --> 00:20:33.670
+<v Allyson Santana>ser variáveis de JavaScript,
+variável de HTML, HTML não, desculpa,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/145-2
+00:20:33.670 --> 00:20:36.816
+<v Allyson Santana>de data layer, variável de cookie. Então</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/146-0
+00:20:37.296 --> 00:20:40.541
+<v Allyson Santana>Uma variável,
+ela vai funcionar para coletar a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/146-1
+00:20:40.541 --> 00:20:44.132
+<v Allyson Santana>informação.
+E ela também tem uma outra função que é</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/146-2
+00:20:44.132 --> 00:20:48.964
+<v Allyson Santana>para informar. Então assim,
+primeiro ela vai coletar e se ela estiver</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/146-3
+00:20:48.964 --> 00:20:52.416
+<v Allyson Santana>sendo utilizada em algum lugar,
+ela vai informar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/147-0
+00:20:53.136 --> 00:20:55.256
+<v Allyson Santana>Como assim, Alison, ela vai informar?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/148-0
+00:20:56.656 --> 00:21:02.669
+<v Allyson Santana>Pensa que a gente está acessando a página,
+a página do Papai Noel, por exemplo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/148-1
+00:21:02.669 --> 00:21:06.727
+<v Allyson Santana>do shopping lá,
+e eu vou ter a página do shopping e a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/148-2
+00:21:06.727 --> 00:21:11.536
+<v Allyson Santana>home do meu shopping.
+Vou usar como exemplo aqui em Recife, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/149-0
+00:21:12.016 --> 00:21:17.776
+<v Allyson Santana>Visita a página que se chama www.shopper.
+com.br, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/150-0
+00:21:20.336 --> 00:21:25.899
+<v Allyson Santana>Esse é a minha URL atual.
+Eu estou na home do site e essa é a minha</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/150-1
+00:21:25.899 --> 00:21:29.743
+<v Allyson Santana>URL.
+Existe uma variável que se chama pageurl,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/150-2
+00:21:29.743 --> 00:21:34.896
+<v Allyson Santana>então quando eu acessei esse site,
+a variável pageurl coletor.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/151-0
+00:21:34.976 --> 00:21:40.096
+<v Allyson Santana>toda a minha URL hdtps dois pontos barra
+barra pipipipopó</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/152-0
+00:21:41.136 --> 00:21:46.275
+<v Allyson Santana>Beleza? Aí eu naveguei, eu disse,
+eu estou querendo saber informações sobre</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/152-1
+00:21:46.275 --> 00:21:50.196
+<v Allyson Santana>o Papai Noel para saber que eu quero
+levar a minha filha.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/152-2
+00:21:50.196 --> 00:21:55.132
+<v Allyson Santana>Cliquei lá no banner lá que tem o Papai
+Noel, cheguei na página www.com.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/152-3
+00:21:55.132 --> 00:21:56.416
+<v Allyson Santana>br shopping.com.br/</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/153-0
+00:21:57.536 --> 00:21:58.896
+<v Allyson Santana>Natal no shopping.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/154-0
+00:22:00.336 --> 00:22:01.856
+<v Allyson Santana>Essa informação que eu tenho</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/155-0
+00:22:02.976 --> 00:22:05.136
+<v Allyson Santana>Barra Natal no shopping se chama.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/156-0
+00:22:06.256 --> 00:22:07.296
+<v Allyson Santana>Caminho da paz.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/157-0
+00:22:08.416 --> 00:22:12.576
+<v Allyson Santana>E dentro do GTM existe uma variável que
+se chama Page Path.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/158-0
+00:22:14.416 --> 00:22:20.096
+<v Allyson Santana>Esse Page Path ele vai coletar apenas a
+informação que vem após o bar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/159-0
+00:22:22.736 --> 00:22:32.176
+<v Allyson Santana>se eu tenho barra Natal no shopping barra
+ano 2026 barra 123 eu vou pegar tudo isso</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/160-0
+00:22:34.656 --> 00:22:39.698
+<v Allyson Santana>Eu tenho barra 2026 exclamação
+interrogação UTM underline source.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/160-1
+00:22:39.698 --> 00:22:45.121
+<v Allyson Santana>Eu vou pegar nessa variável,
+não vou pegar. A minha pageurl vai pegar,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/160-2
+00:22:45.121 --> 00:22:49.856
+<v Allyson Santana>mas o meu path não,
+porque o pageurl vai olhar para tudo URL.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/161-0
+00:22:50.096 --> 00:22:52.784
+<v Allyson Santana>O meu path,
+ele só vai olhar para a parte dessa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/161-1
+00:22:52.784 --> 00:22:55.752
+<v Allyson Santana>página do meu,
+ele só vai olhar para o meu path, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/161-2
+00:22:55.752 --> 00:22:56.816
+<v Allyson Santana>Então, digamos que.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/162-0
+00:22:57.776 --> 00:23:03.416
+<v Allyson Santana>eu esteja precisando criar um acionador
+onde eu quero que minha tag do GA4 só</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/162-1
+00:23:03.416 --> 00:23:07.536
+<v Allyson Santana>dispare quando o usuário chegar na página
+do Papai Noel.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/163-0
+00:23:08.696 --> 00:23:12.384
+<v Allyson Santana>O que é que eu vou fazer?
+Eu já tenho uma variável pronta</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/163-1
+00:23:12.384 --> 00:23:17.343
+<v Allyson Santana>incorporada que ele coleta aonde a minha
+variável, onde, qual é a minha peça,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/163-2
+00:23:17.343 --> 00:23:20.140
+<v Allyson Santana>certo?
+Então eu vou simplesmente pegar essa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/163-3
+00:23:20.140 --> 00:23:23.256
+<v Allyson Santana>variável,
+eu vou colocar no meu sonador e vou me</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/163-4
+00:23:23.256 --> 00:23:24.336
+<v Allyson Santana>dizer e vou dizer</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/164-0
+00:23:24.376 --> 00:23:26.875
+<v Allyson Santana>Pro meu acionador,
+o meu acionador tem que ser</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/164-1
+00:23:26.875 --> 00:23:28.256
+<v Allyson Santana>desvisualização de página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/165-0
+00:23:29.696 --> 00:23:32.543
+<v Allyson Santana>Aí ele vai perguntar algumas
+visualizações ou todas?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/165-1
+00:23:32.543 --> 00:23:35.390
+<v Allyson Santana>Aí eu vou dizer algumas e ele vai me
+abrir um campo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/165-2
+00:23:35.390 --> 00:23:37.861
+<v Allyson Santana>Esse campo é para eu colocar uma variável
+lá.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/165-3
+00:23:37.861 --> 00:23:41.943
+<v Allyson Santana>E aí eu vou dizer a minha variável que eu
+vou escolher vai ser o Page Path.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/165-4
+00:23:41.943 --> 00:23:44.736
+<v Allyson Santana>Então quando o meu Page Path for igual a
+esse aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/166-0
+00:23:45.296 --> 00:23:48.314
+<v Allyson Santana>Você vai disparar.
+Então entenderam como a variável é</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/166-1
+00:23:48.314 --> 00:23:50.996
+<v Allyson Santana>utilizada?
+Ela vai coletar em algum lugar e vai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/166-2
+00:23:50.996 --> 00:23:52.336
+<v Allyson Santana>informar em outro lugar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/167-0
+00:23:53.416 --> 00:23:53.856
+<v Allyson Santana>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/169-0
+00:23:56.176 --> 00:23:59.296
+<v Allyson Santana>Alguma dúvida, gente,
+sobre tag acionador variável?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/168-0
+00:23:58.736 --> 00:23:59.296
+<v Eduardo Arantes>De boa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/170-0
+00:24:01.136 --> 00:24:02.176
+<v Allyson Santana>Claro pra todo mundo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/171-0
+00:24:01.656 --> 00:24:02.016
+<v Cau&#227; Amaral>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/172-0
+00:24:03.696 --> 00:24:04.256
+<v Karlla Lana>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/173-0
+00:24:05.176 --> 00:24:06.896
+<v Allyson Santana>Beleza, let's go!</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/174-0
+00:24:11.936 --> 00:24:16.608
+<v Allyson Santana>Ah, deixa eu mostrar aqui, é,
+não vou falar aqui e depois daqui a pouco</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/174-1
+00:24:16.608 --> 00:24:17.256
+<v Allyson Santana>eu mostro.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/175-0
+00:24:18.256 --> 00:24:18.736
+<v Allyson Santana>Então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/176-0
+00:24:25.376 --> 00:24:26.416
+<v Allyson Santana>Quando a gente vem pra cá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/177-0
+00:24:29.456 --> 00:24:30.736
+<v Allyson Santana>Estou vendo meu tag menu, certo?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/178-0
+00:24:34.656 --> 00:24:34.976
+<v Cau&#227; Amaral>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/179-0
+00:24:35.856 --> 00:24:36.096
+<v Allyson Santana>It's.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/180-0
+00:24:37.776 --> 00:24:43.188
+<v Allyson Santana>Aqui a gente tem uma sessãozinha,
+que é o nosso guia dentro do trag manager.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/180-1
+00:24:43.188 --> 00:24:45.296
+<v Allyson Santana>Na verdade não é o nosso guia.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/181-0
+00:24:47.056 --> 00:24:50.576
+<v Allyson Santana>São algumas opções que a gente tem dentro
+do Tag Manager.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/182-0
+00:24:51.696 --> 00:24:55.216
+<v Allyson Santana>A gente vai ter um visão geral que onde
+ele vai dar pra gente ali.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/183-0
+00:24:57.456 --> 00:24:59.056
+<v Allyson Santana>Ele vai mostrar para a gente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/184-0
+00:25:00.256 --> 00:25:06.096
+<v Allyson Santana>Todo o ambiente do tag manager,
+o que tem de alteração sendo feita?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/185-0
+00:25:09.576 --> 00:25:09.856
+<v Allyson Santana>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/190-0
+00:25:25.656 --> 00:25:26.416
+<v Allyson Santana>But not many.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/191-0
+00:25:35.616 --> 00:25:36.896
+<v Allyson Santana>A gente vai ter uma visão geral.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/192-0
+00:25:38.576 --> 00:25:42.599
+<v Allyson Santana>vai mostrar pra gente um overview de tudo
+que está acontecendo no nosso container</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/192-1
+00:25:42.599 --> 00:25:46.278
+<v Allyson Santana>nesse momento. Se tem alteração pendente,
+ele vai ficar assim. Se não tem,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/192-2
+00:25:46.278 --> 00:25:48.976
+<v Allyson Santana>ele vai ficar assim.
+Alterações pendentes erradas, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/193-0
+00:25:50.816 --> 00:25:56.473
+<v Allyson Santana>ele vai dizer o container e onde ele está
+implementado nesse aqui a gente tem um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/193-1
+00:25:56.473 --> 00:26:01.920
+<v Allyson Santana>container de teste a gente não tem nada
+implementado mas aqui a gente vai ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/193-2
+00:26:01.920 --> 00:26:07.507
+<v Allyson Santana>esse código ele tá mandando sinais para o
+destino a gente vai entrar no detalhe</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/193-3
+00:26:07.507 --> 00:26:07.856
+<v Allyson Santana>sobre</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/194-0
+00:26:08.176 --> 00:26:12.032
+<v Allyson Santana>É configurações destino no próximo
+momento, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/194-1
+00:26:12.032 --> 00:26:14.256
+<v Allyson Santana>Mas mostrando para vocês aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/195-0
+00:26:15.536 --> 00:26:19.269
+<v Allyson Santana>a nossa visão geral.
+Então ele dá um overview bem global mesmo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/195-1
+00:26:19.269 --> 00:26:23.416
+<v Allyson Santana>do que tem para ser enviado,
+se a gente quer criar um novo workspace,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/195-2
+00:26:23.416 --> 00:26:27.148
+<v Allyson Santana>se a gente quer ver o que está
+acontecendo em outro workspace,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/195-3
+00:26:27.148 --> 00:26:30.880
+<v Allyson Santana>a gente também consegue.
+A gente vai olhar aqui detalhadamente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/195-4
+00:26:30.880 --> 00:26:31.176
+<v Allyson Santana>sobre</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/196-0
+00:26:31.296 --> 00:26:35.245
+<v Allyson Santana>esse espaço de trabalho que é que tem
+implementado se tem algum aviso se não</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/196-1
+00:26:35.245 --> 00:26:39.193
+<v Allyson Santana>tem beleza isso aqui é uma visão mais
+global mesmo é mais para a gente ver o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/196-2
+00:26:39.193 --> 00:26:43.500
+<v Allyson Santana>que tá rolando tem muito que alterar aqui
+não a gente consegue alterar aqui a gente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/196-3
+00:26:43.500 --> 00:26:46.576
+<v Allyson Santana>consegue por exemplo eu criei um
+acionador que o generative</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/197-0
+00:26:47.056 --> 00:26:50.292
+<v Allyson Santana>E aí eu vou,
+eu não tenho acesso nesse container,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/197-1
+00:26:50.292 --> 00:26:54.952
+<v Allyson Santana>mas aqui poderia excluir também.
+Existe uma pessoa aqui de excluir, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/197-2
+00:26:54.952 --> 00:26:58.576
+<v Allyson Santana>Desfazer a alteração. E aí, então,
+essa aqui excluiria.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/198-0
+00:26:59.856 --> 00:27:00.416
+<v Allyson Santana>Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/199-0
+00:27:02.736 --> 00:27:09.416
+<v Allyson Santana>aqui a gente vai ter as configurações tá
+em configurações gente é um pouquinho</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/199-1
+00:27:09.416 --> 00:27:16.095
+<v Allyson Santana>específico porque é uma atualização nova
+que o Google teve que o Google trouxe</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/199-2
+00:27:16.095 --> 00:27:17.616
+<v Allyson Santana>para o tag Manager</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/200-0
+00:27:17.936 --> 00:27:21.056
+<v Allyson Santana>Essa atualização tem alguns dias aí.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/201-0
+00:27:22.336 --> 00:27:27.951
+<v Allyson Santana>e nessa nessa nessa sessão aqui a gente
+faz a configuração dos destinos do Google</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/201-1
+00:27:27.951 --> 00:27:30.416
+<v Allyson Santana>que é que são esses destinos Alisson</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/202-0
+00:27:31.456 --> 00:27:34.818
+<v Allyson Santana>O Google,
+ele tenta cada vez mais ligar as suas</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/202-1
+00:27:34.818 --> 00:27:39.651
+<v Allyson Santana>ferramentas. Então, por exemplo,
+a gente vai ter Google Tag Manager,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/202-2
+00:27:39.651 --> 00:27:43.994
+<v Allyson Santana>a gente vai ter Google Ads,
+a gente vai ter Google Analytics,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/202-3
+00:27:43.994 --> 00:27:48.336
+<v Allyson Santana>a gente vai ter Camping Manager,
+que é o tem o dv 360, então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/203-0
+00:27:48.656 --> 00:27:54.656
+<v Allyson Santana>Todas são ferramentas da do ecossistema
+Google, então ele tenta integrar todas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/204-0
+00:27:56.336 --> 00:28:00.477
+<v Allyson Santana>Utilizando o Tag Manager,
+então aqui dentro a gente consegue</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/204-1
+00:28:00.477 --> 00:28:04.956
+<v Allyson Santana>configurar os destinos onde esse Tag
+Manager, esse ambiente aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/204-2
+00:28:04.956 --> 00:28:08.961
+<v Allyson Santana>vai estar enviando sinais para algumas
+ferramentas Google.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/204-3
+00:28:08.961 --> 00:28:11.336
+<v Allyson Santana>Então aqui a gente tem configurado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/205-0
+00:28:11.456 --> 00:28:15.289
+<v Allyson Santana>Um único destino, por enquanto,
+que é o Google Analytics 4.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/205-1
+00:28:15.289 --> 00:28:20.654
+<v Allyson Santana>A gente pegou esse fluxo de dados e está
+enviando essa informação para o Analytics,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/205-2
+00:28:20.654 --> 00:28:23.847
+<v Allyson Santana>beleza?
+A partir do momento que a gente cria essa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/205-3
+00:28:23.847 --> 00:28:26.976
+<v Allyson Santana>configuração aqui,
+ele cria para a gente uma tag</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/206-0
+00:28:27.456 --> 00:28:30.016
+<v Allyson Santana>que a gente vai ver é essa próxima sessão
+aqui agora.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/207-0
+00:28:32.416 --> 00:28:35.461
+<v Allyson Santana>Aqui em tags,
+a gente vê todas as tags que estão</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/207-1
+00:28:35.461 --> 00:28:38.318
+<v Allyson Santana>implementadas no container,
+seja tag pausada,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/207-2
+00:28:38.318 --> 00:28:42.356
+<v Allyson Santana>seja tag sendo utilizada,
+a gente só não vê o que está excluído,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/207-3
+00:28:42.356 --> 00:28:46.456
+<v Allyson Santana>porque aí também já é demais, né?
+Então aqui a gente vai ver tag.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/208-0
+00:28:47.136 --> 00:28:51.606
+<v Allyson Santana>De evento a gente vai ver tag de
+configuração, como é o caso dessa aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/208-1
+00:28:51.606 --> 00:28:55.953
+<v Allyson Santana>Isso aqui é uma tag de configuração.
+Tá vendo aqui o tipo tá só Google</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/208-2
+00:28:55.953 --> 00:28:59.136
+<v Allyson Santana>Analytics e não está Google Analytics
+evento do G4.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/209-0
+00:29:00.016 --> 00:29:03.339
+<v Allyson Santana>Tá,
+então isso é a configuração e isso é o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/209-1
+00:29:03.339 --> 00:29:06.970
+<v Allyson Santana>evento.
+Para o evento funcionar perfeitamente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/209-2
+00:29:06.970 --> 00:29:11.296
+<v Allyson Santana>é recomendado que essa técnica esteja
+implementada, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/210-0
+00:29:12.576 --> 00:29:17.459
+<v Allyson Santana>Essa tag tem que ter o envio do mesmo
+sinal para onde o evento vai estar. Ah,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/210-1
+00:29:17.459 --> 00:29:20.339
+<v Allyson Santana>Alisson,
+mas nessa aqui eu criei uma variável</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/210-2
+00:29:20.339 --> 00:29:23.657
+<v Allyson Santana>customizada,
+onde nessa variável eu vou ter 5 fluxos</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/210-3
+00:29:23.657 --> 00:29:27.288
+<v Allyson Santana>de dados. Beleza,
+mas aí você vai ter que criar uma regra</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/210-4
+00:29:27.288 --> 00:29:27.976
+<v Allyson Santana>para dizer.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/211-0
+00:29:28.496 --> 00:29:32.670
+<v Allyson Santana>Para onde cada um vai ter que ter,
+para onde cada um vai ter que estar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/211-1
+00:29:32.670 --> 00:29:37.138
+<v Allyson Santana>enviando esse sinal. Mais para frente,
+vocês vão entender um pouquinho mais</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/211-2
+00:29:37.138 --> 00:29:40.783
+<v Allyson Santana>sobre isso, beleza? Mas, em resumo,
+dentro de um Tag Manager,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/211-3
+00:29:40.783 --> 00:29:44.016
+<v Allyson Santana>eu posso ter vários envios de sinais para
+o Analytics.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/212-0
+00:29:44.256 --> 00:29:48.996
+<v Allyson Santana>Vários metas, vários Google Ads, enfim,
+várias ferramentas, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/212-1
+00:29:48.996 --> 00:29:53.666
+<v Allyson Santana>Nada está escrito em pedra,
+que precisa ter que ter um, apenas um,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/212-2
+00:29:53.666 --> 00:29:57.360
+<v Allyson Santana>mas é importante que tenha sinalização,
+organização,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/212-3
+00:29:57.360 --> 00:30:00.496
+<v Allyson Santana>para que nada se misture ou se envie
+sinais.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/213-0
+00:30:00.736 --> 00:30:05.354
+<v Allyson Santana>Para locais incorretos, exemplo,
+eu tenho o generate lead e eu só tenho um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/213-1
+00:30:05.354 --> 00:30:08.616
+<v Allyson Santana>fluxo de lead,
+então eu tenho que ter cuidado no meu</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/213-2
+00:30:08.616 --> 00:30:12.433
+<v Allyson Santana>acionador para ele disparar apenas para o
+meu fluxo de dados,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/213-3
+00:30:12.433 --> 00:30:16.496
+<v Allyson Santana>para o meu data stream,
+que eu sei que tem que receber isso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/214-0
+00:30:17.696 --> 00:30:20.534
+<v Allyson Santana>Outro caso é, por exemplo,
+eu vou ter um purchase,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/214-1
+00:30:20.534 --> 00:30:23.372
+<v Allyson Santana>eu vou ter um purchase no fluxo de
+e-commerce, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/214-2
+00:30:23.372 --> 00:30:27.434
+<v Allyson Santana>Se eu pego esse fluxo de dados,
+esse data stream e mando para o mesmo do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/214-3
+00:30:27.434 --> 00:30:31.608
+<v Allyson Santana>generate lead, eu preciso entender,
+faz sentido? Não, não faz. Se não faz,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/214-4
+00:30:31.608 --> 00:30:32.776
+<v Allyson Santana>eu tenho que alterar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/217-0
+00:30:33.296 --> 00:30:36.229
+<v Allyson Santana>Beleza? Então,
+vocês vão se deparar com algumas</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/217-1
+00:30:36.229 --> 00:30:39.284
+<v Allyson Santana>situações onde vai ter mais de um fluxo
+de dados,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/217-2
+00:30:39.284 --> 00:30:44.416
+<v Allyson Santana>vai ter mais de uma tag dessa aqui dentro
+de um container, beleza? E tá tudo certo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/218-0
+00:30:45.536 --> 00:30:49.133
+<v Allyson Santana>Não é assim, não é o ideal,
+porque se a gente tem um container,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/218-1
+00:30:49.133 --> 00:30:53.236
+<v Allyson Santana>o ideal é que a gente separe os sites,
+separe os domínios por containers</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/218-2
+00:30:53.236 --> 00:30:56.158
+<v Allyson Santana>diferentes,
+mas vai muito a organização do cliente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/218-3
+00:30:56.158 --> 00:30:58.463
+<v Allyson Santana>tá?
+Então o ideal é que a gente sugira a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/218-4
+00:30:58.463 --> 00:31:01.216
+<v Allyson Santana>modificação e tal, caso não,
+se a gente ver que.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/219-0
+00:31:01.376 --> 00:31:05.545
+<v Allyson Santana>Não tem nenhum problema se o acionador
+está separando tudo direitinho,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/219-1
+00:31:05.545 --> 00:31:08.833
+<v Allyson Santana>não tem ninguém invadindo espaço em
+ninguém. Maravilha,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/219-2
+00:31:08.833 --> 00:31:11.945
+<v Allyson Santana>a gente segue com um fluxo. Fechou?
+Aí aqui em tags,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/219-3
+00:31:11.945 --> 00:31:14.176
+<v Allyson Santana>a gente pode ter tags do conta pra cá.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/221-0
+00:31:15.376 --> 00:31:18.938
+<v Allyson Santana>Aí aqui em tags,
+a gente consegue ter tags de vários</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/221-1
+00:31:18.938 --> 00:31:22.298
+<v Allyson Santana>modelos, tá?
+Aí aqui a gente tem alguns exemplos,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/221-2
+00:31:22.298 --> 00:31:26.599
+<v Allyson Santana>a gente tem tag do Google Analytics,
+a gente tag do Google Ads,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/221-3
+00:31:26.599 --> 00:31:30.496
+<v Allyson Santana>Fludlight do Camp manager,
+a gente pode ter tags do Meta,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/222-0
+00:31:30.816 --> 00:31:36.576
+<v Allyson Santana>Tag Hotjar, Microsoft Clarity, LinkedIn,
+site tag, TikTok. Então assim,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/222-1
+00:31:36.576 --> 00:31:43.376
+<v Allyson Santana>o que vocês imaginarem, a gente tem aqui.
+Modelos pré-prontos para serem utilizados.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/222-2
+00:31:43.376 --> 00:31:47.296
+<v Allyson Santana>Ah, Alisson,
+eu sou old school e eu quero criar,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/222-3
+00:31:47.296 --> 00:31:49.216
+<v Allyson Santana>eu só gosto de tag HTML.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/223-0
+00:31:49.696 --> 00:31:52.567
+<v Allyson Santana>Tem aqui também, cadê aqui?
+Techs personalizados,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/223-1
+00:31:52.567 --> 00:31:55.495
+<v Allyson Santana>HTML é personalizado. Aí aqui eu vou,
+por exemplo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/223-2
+00:31:55.495 --> 00:32:00.031
+<v Allyson Santana>eu não quero usar um modelo de tag para o
+Google Analytics, então eu vou usar,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/223-3
+00:32:00.031 --> 00:32:04.336
+<v Allyson Santana>como é que eu vou enviar o sinal para o
+G4? Também dá para ser feito HTML.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/224-0
+00:32:04.576 --> 00:32:11.651
+<v Allyson Santana>Quem usa isso? Eu acho que quase ninguém,
+mas se você quer usar, é paciência.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/224-1
+00:32:11.651 --> 00:32:17.818
+<v Allyson Santana>HTML geralmente a gente usa para poder,
+por exemplo, criar cookies,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/224-2
+00:32:17.818 --> 00:32:20.176
+<v Allyson Santana>para armazenar informação.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/225-0
+00:32:20.496 --> 00:32:28.020
+<v Allyson Santana>A gente usa HTML para poder, por exemplo,
+a gente teve um caso de um cliente aqui</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/225-1
+00:32:28.020 --> 00:32:33.616
+<v Allyson Santana>na Lima, que era o Amarante,
+e existia um motor de reservas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/226-0
+00:32:34.576 --> 00:32:37.291
+<v Allyson Santana>É para quem não sabe,
+é do Salinas Maragogi.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/226-1
+00:32:37.291 --> 00:32:41.754
+<v Allyson Santana>Acho que agora vai ficar mais claro.
+Ele tinha um site onde ele tinha uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/226-2
+00:32:41.754 --> 00:32:42.176
+<v Allyson Santana>página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/227-0
+00:32:43.216 --> 00:32:47.164
+<v Allyson Santana>E quando o usuário caia nessa página,
+ele interagia com ela,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/227-1
+00:32:47.164 --> 00:32:51.888
+<v Allyson Santana>mudava a data que ele tem interesse e
+clicava no botão de reservar ou de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/227-2
+00:32:51.888 --> 00:32:55.512
+<v Allyson Santana>escolher a data. E aí ele ia para o motor.
+Nesse motor,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/227-3
+00:32:55.512 --> 00:32:57.776
+<v Allyson Santana>que é como se fosse o book da vida,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-0
+00:32:58.336 --> 00:33:02.597
+<v Allyson Santana>Nesse motor, ele estava perdendo a sessão.
+Quando ele interagia novamente com o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-1
+00:33:02.597 --> 00:33:05.473
+<v Allyson Santana>motor, alterava a data,
+ele estava perdendo a sessão.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-2
+00:33:05.473 --> 00:33:09.041
+<v Allyson Santana>Então o que foi que a gente fez?
+A gente criou uma solução de HTML</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-3
+00:33:09.041 --> 00:33:12.076
+<v Allyson Santana>personalizado,
+onde a gente armazenou essa informação em</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-4
+00:33:12.076 --> 00:33:14.899
+<v Allyson Santana>um cookie,
+jogou as informações para frente e ficava</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/228-5
+00:33:14.899 --> 00:33:16.336
+<v Allyson Santana>resgatando na outra página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/229-0
+00:33:17.616 --> 00:33:22.376
+<v Allyson Santana>Como é que isso foi feito?
+De HTML personalizado. Aí, posteriormente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/229-1
+00:33:22.376 --> 00:33:25.912
+<v Allyson Santana>aí Allyson,
+nesse caso a gente não teve tag do UG4,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/229-2
+00:33:25.912 --> 00:33:29.992
+<v Allyson Santana>tag do meta? Teve.
+Mas primeiro a gente precisou fazer esse</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/229-3
+00:33:29.992 --> 00:33:31.216
+<v Allyson Santana>paliativo técnico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/230-0
+00:33:32.016 --> 00:33:37.856
+<v Allyson Santana>Para que os dados chegassem,
+permanecendo a sessão é.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/231-0
+00:33:39.856 --> 00:33:43.386
+<v Allyson Santana>preservando a sessão,
+preservando os parâmetros entre a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/231-1
+00:33:43.386 --> 00:33:47.797
+<v Allyson Santana>passagem de domínio e a alteração de rota
+dentro do motor de reserva.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/231-2
+00:33:47.797 --> 00:33:52.775
+<v Allyson Santana>Então nesse caso a gente utilizou uma tag
+da HTML personalizada para fazer uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/231-3
+00:33:52.775 --> 00:33:53.216
+<v Allyson Santana>função.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/232-0
+00:33:54.656 --> 00:34:00.853
+<v Allyson Santana>mas dentro dessa tag tinha um bocado de
+variável tinha um bocado de cookie tinha</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/232-1
+00:34:00.853 --> 00:34:06.668
+<v Allyson Santana>um bocado de coisa Beleza depois um tempo
+vocês vão ver isso aí mas aí aqui</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/232-2
+00:34:06.668 --> 00:34:10.416
+<v Allyson Santana>geralmente a gente utiliza são os modelos
+de tag</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/233-0
+00:34:11.056 --> 00:34:16.555
+<v Allyson Santana>Mas não tem nada escrito em pedra que não
+pode utilizar HTML personalizado, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/233-1
+00:34:16.555 --> 00:34:18.256
+<v Allyson Santana>Mas se eu tenho isso aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/234-0
+00:34:19.456 --> 00:34:22.825
+<v Allyson Santana>E onde eu só vou botar o ID da métrica,
+botar o nome do evento,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/234-1
+00:34:22.825 --> 00:34:26.194
+<v Allyson Santana>escrever os parâmetros,
+por que eu vou criar código podendo ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/234-2
+00:34:26.194 --> 00:34:29.668
+<v Allyson Santana>erro em linha e enfim. Beleza?
+Então aqui está a sessão das tags,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/234-3
+00:34:29.668 --> 00:34:33.090
+<v Allyson Santana>onde a gente consegue ver todas as tags
+que estão implementadas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/234-4
+00:34:33.090 --> 00:34:36.616
+<v Allyson Santana>E aí quando ela está implementada ela
+aparece desse jeitinho aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/235-0
+00:34:37.056 --> 00:34:40.923
+<v Allyson Santana>Isso aqui é do analytics,
+no caso é de configuração que a gente vê</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/235-1
+00:34:40.923 --> 00:34:45.310
+<v Allyson Santana>aqui em cima. Aqui a gente vai ter evento,
+tá? E enfim, aí a gente vai ter,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/235-2
+00:34:45.310 --> 00:34:47.907
+<v Allyson Santana>se tivesse do metapixel,
+teria do metapixel,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/235-3
+00:34:47.907 --> 00:34:49.696
+<v Allyson Santana>aí apareceria dessa forma aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/236-0
+00:34:52.496 --> 00:34:55.736
+<v Allyson Santana>Ele ficasse at a pixel additional model.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/237-0
+00:34:59.616 --> 00:35:00.976
+<v Allyson Santana>I, por exemplo, aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/238-0
+00:35:09.776 --> 00:35:14.136
+<v Allyson Santana>Aí aqui a nossa fica aqui,
+em vez de Google Analytics 4 ou Eventos</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/238-1
+00:35:14.136 --> 00:35:18.690
+<v Allyson Santana>G4 fica assim, metapixel, tá?
+E a depender das outras ferramentas vai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/238-2
+00:35:18.690 --> 00:35:22.789
+<v Allyson Santana>ficar o nome da ferramenta ou o nome do
+modelo da tag. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/238-3
+00:35:22.789 --> 00:35:24.936
+<v Allyson Santana>Alguma dúvida a gente sobre tags?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/239-0
+00:35:26.496 --> 00:35:27.056
+<v Eduardo Arantes>Não, olha.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/240-0
+00:35:27.456 --> 00:35:28.336
+<v Cau&#227; Amaral>Não, tranquilo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/242-0
+00:35:27.736 --> 00:35:32.000
+<v Allyson Santana>Então, beleza,
+maravilha Vamos ver aqui agora a questão</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/241-0
+00:35:28.656 --> 00:35:28.976
+<v Karlla Lana>Não.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/242-1
+00:35:32.000 --> 00:35:38.396
+<v Allyson Santana>um pouquinho sobre acionadores Lembrando,
+um acionador é o que faz uma tag disparar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/242-2
+00:35:38.396 --> 00:35:42.736
+<v Allyson Santana>Se eu não tenho um acionador em uma tag,
+ela não dispara</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/243-0
+00:35:43.456 --> 00:35:46.496
+<v Allyson Santana>anão ser que ela esteja atrelada a outra
+tag</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/244-0
+00:35:47.776 --> 00:35:54.063
+<v Allyson Santana>sendo inserida como sequenciamento de tag,
+aí ela vai disparar via a outra que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/244-1
+00:35:54.063 --> 00:35:58.758
+<v Allyson Santana>precisa ter uma senador. Então,
+digamos que eu estou aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/244-2
+00:35:58.758 --> 00:36:02.816
+<v Allyson Santana>criei minha tag,
+eu não costumo criar assim, eu já</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/245-0
+00:36:03.096 --> 00:36:07.423
+<v Allyson Santana>crio do meu evento, da minha tag,
+eu já venho aqui, crio um acionador,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/245-1
+00:36:07.423 --> 00:36:12.176
+<v Allyson Santana>mas tem gente que gosta de criar e vim
+separado aqui, criar um acionador, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/246-0
+00:36:13.416 --> 00:36:18.569
+<v Allyson Santana>Vou vir aqui, vou criar meu acionador.
+No acionador, gente, existe,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/246-1
+00:36:18.569 --> 00:36:21.903
+<v Allyson Santana>assim como as tags,
+existem vários modelos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/246-2
+00:36:21.903 --> 00:36:25.616
+<v Allyson Santana>Não vou dizer modelo,
+mas tipo de acionador, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/247-0
+00:36:26.976 --> 00:36:31.172
+<v Allyson Santana>Aí aqui a gente tem algumas sessões pra
+esses acionadores.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/247-1
+00:36:31.172 --> 00:36:35.510
+<v Allyson Santana>Quais sessões são essas?
+Se eu vou ter sessão de exibição de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/247-2
+00:36:35.510 --> 00:36:41.128
+<v Allyson Santana>página e eu vou ter uma sessão de clique.
+Vou ter uma sessão de engajamento do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/247-3
+00:36:41.128 --> 00:36:41.696
+<v Allyson Santana>usuário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/248-0
+00:36:41.936 --> 00:36:46.128
+<v Allyson Santana>Eu vou ter uma sessão de outros.
+Qual a diferença de um para o outro?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/248-1
+00:36:46.128 --> 00:36:49.062
+<v Allyson Santana>O próprio nome está dizendo qual a
+diferença já.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/248-2
+00:36:49.062 --> 00:36:51.696
+<v Allyson Santana>Se eu vou disparar uma tag que precisa
+ser.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/249-0
+00:36:52.896 --> 00:36:57.428
+<v Allyson Santana>é acionada no carregamento de uma página,
+o nome está dizendo aqui ó,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/249-1
+00:36:57.428 --> 00:37:00.664
+<v Allyson Santana>exibição de página,
+eu vou ter essas opções aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/249-2
+00:37:00.664 --> 00:37:04.289
+<v Allyson Santana>Eu vou ter o dom pronto,
+eu vou ter exibição de página,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/249-3
+00:37:04.289 --> 00:37:07.849
+<v Allyson Santana>inicialização,
+inicialização de consentimento e janela</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/249-4
+00:37:07.849 --> 00:37:08.496
+<v Allyson Santana>carregada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/250-0
+00:37:09.616 --> 00:37:12.016
+<v Allyson Santana>Qual a diferença de um para o outro?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/251-0
+00:37:13.376 --> 00:37:14.176
+<v Allyson Santana>É documento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/252-0
+00:37:15.536 --> 00:37:22.746
+<v Allyson Santana>documento é o site o código do site é um
+documento então dom pronto é documento</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/252-1
+00:37:22.746 --> 00:37:30.045
+<v Allyson Santana>pronto ou seja todo o meu documento foi
+finalizado foi lido carregado quem usa o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/252-2
+00:37:30.045 --> 00:37:31.216
+<v Allyson Santana>GTM em inglês</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/253-0
+00:37:31.376 --> 00:37:37.695
+<v Allyson Santana>Talvez fique down read.
+Exibição de página é quando isso que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/253-1
+00:37:37.695 --> 00:37:39.456
+<v Allyson Santana>vocês estão vendo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/254-0
+00:37:40.496 --> 00:37:41.216
+<v Allyson Santana>Isso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/255-0
+00:37:42.416 --> 00:37:47.016
+<v Allyson Santana>Essa interface aqui, ela é exibida,
+então exibição de página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/256-0
+00:37:47.936 --> 00:37:49.136
+<v Allyson Santana>Inicialização.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/257-0
+00:37:50.016 --> 00:37:53.852
+<v Allyson Santana>O próprio nome está dizendo é quando o
+meu container, o meu GTM,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/257-1
+00:37:53.852 --> 00:37:58.042
+<v Allyson Santana>lembra que o GTM é um código que está
+inserido no site por um snippet,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/257-2
+00:37:58.042 --> 00:38:01.936
+<v Allyson Santana>que eu vou mostrar para vocês aqui o
+snippet, esqueci de mostrar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/258-0
+00:38:03.216 --> 00:38:08.382
+<v Allyson Santana>Esse código ele é inserido no site.
+Quando o site abre, o usuário interagiu,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/258-1
+00:38:08.382 --> 00:38:12.005
+<v Allyson Santana>por exemplo,
+clicou no anúncio lá do Google e caiu no</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/258-2
+00:38:12.005 --> 00:38:16.365
+<v Allyson Santana>site. O site está carregando,
+dispara alguns eventos entre ele a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/258-3
+00:38:16.365 --> 00:38:19.988
+<v Allyson Santana>inicialização.
+Inicialização não quer dizer que o meu</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/258-4
+00:38:19.988 --> 00:38:20.256
+<v Allyson Santana>site</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/259-0
+00:38:20.816 --> 00:38:23.696
+<v Allyson Santana>Meu documento está pronto,
+link minha janela está carregada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/260-0
+00:38:25.536 --> 00:38:29.986
+<v Allyson Santana>Mas inicialização significa que o site
+está iniciando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/260-1
+00:38:29.986 --> 00:38:32.656
+<v Allyson Santana>É inicialização de consentimento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/261-0
+00:38:33.856 --> 00:38:39.305
+<v Allyson Santana>É quando tem alguns sites que tem um
+termo de consentimento embutido no código</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/261-1
+00:38:39.305 --> 00:38:39.856
+<v Allyson Santana>do site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/262-0
+00:38:40.976 --> 00:38:46.133
+<v Allyson Santana>estão iniciando.
+Então quando aquela paradinha lá dos</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/262-1
+00:38:46.133 --> 00:38:53.487
+<v Allyson Santana>termos de consentimento do site vai
+começar a aparecer, dispara esse evento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/262-2
+00:38:53.487 --> 00:38:56.256
+<v Allyson Santana>E o janela carregada é quando</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/263-0
+00:38:56.896 --> 00:39:00.896
+<v Allyson Santana>Praticamente tudo é exibido, beleza? Então</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/264-0
+00:39:02.496 --> 00:39:05.536
+<v Allyson Santana>Alguma dúvida sobre esses acionadores,
+gente?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/265-0
+00:39:09.016 --> 00:39:09.776
+<v Eduardo Arantes>Estão de boa também.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/266-0
+00:39:09.536 --> 00:39:10.576
+<v Cau&#227; Amaral>Tranquilo até agora.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/267-0
+00:39:11.056 --> 00:39:11.616
+<v Allyson Santana>There it is.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/268-0
+00:39:14.096 --> 00:39:14.896
+<v Allyson Santana>Vamos pra clique.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/269-0
+00:39:16.576 --> 00:39:23.336
+<v Allyson Santana>Em clique, a gente tem duas opções,
+apenas links e todos os elementos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/270-0
+00:39:24.656 --> 00:39:25.856
+<v Allyson Santana>Qual a diferença de um pro outro?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/271-0
+00:39:26.976 --> 00:39:31.936
+<v Allyson Santana>Não apenas links, a gente vai estar, é,
+não sei se vocês já viram botões.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/272-0
+00:39:33.856 --> 00:39:35.296
+<v Allyson Santana>Keep.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/273-0
+00:39:37.776 --> 00:39:40.416
+<v Allyson Santana>Deixa eu ver aqui.
+Alguém me diz aí um site aí.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/274-0
+00:39:43.696 --> 00:39:45.056
+<v Eduardo Arantes>Pode ser o Davi, então é o Davi.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/275-0
+00:39:45.216 --> 00:39:45.856
+<v Cau&#227; Amaral>Vivo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/276-0
+00:39:46.256 --> 00:39:46.656
+<v Allyson Santana>It is.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/277-0
+00:39:48.176 --> 00:39:48.496
+<v Allyson Santana>But</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/278-0
+00:39:53.456 --> 00:39:57.456
+<v Allyson Santana>olha aqui embaixo tá olha aqui nessa
+perto da minha barra de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/279-0
+00:39:58.816 --> 00:39:59.616
+<v Allyson Santana>Tarefas aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/281-0
+00:40:00.696 --> 00:40:02.096
+<v Allyson Santana>vendo que tá aparecendo um link ali</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/280-0
+00:40:00.816 --> 00:40:01.056
+<v Eduardo Arantes>Mm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/282-0
+00:40:04.736 --> 00:40:05.056
+<v Eduardo Arantes>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/283-0
+00:40:05.936 --> 00:40:07.856
+<v Allyson Santana>vivo.com.br/empresas</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/285-0
+00:40:08.976 --> 00:40:13.381
+<v Allyson Santana>deixa eu ver se tem outro aqui ó ó tá
+vendo outro outro link agora aparecendo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/284-0
+00:40:09.056 --> 00:40:09.416
+<v Eduardo Arantes>Mhm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/285-1
+00:40:13.381 --> 00:40:13.776
+<v Allyson Santana>embaixo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/286-0
+00:40:16.496 --> 00:40:18.216
+<v Allyson Santana>Beleza, agora vê se vai aparecer nesse.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/287-0
+00:40:20.976 --> 00:40:21.696
+<v Allyson Santana>Não tem nada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/288-0
+00:40:22.176 --> 00:40:22.576
+<v Eduardo Arantes>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/289-0
+00:40:23.696 --> 00:40:25.936
+<v Allyson Santana>Então, a diferença</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/291-0
+00:40:26.896 --> 00:40:32.632
+<v Allyson Santana>de apenas links para todos os elementos
+esse todos os elementos aqui a gente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/291-1
+00:40:32.632 --> 00:40:33.376
+<v Allyson Santana>utilizaria</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/292-0
+00:40:34.336 --> 00:40:37.376
+<v Allyson Santana>Quando fosse utilizar o clique em um
+botão.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/293-0
+00:40:38.656 --> 00:40:43.056
+<v Allyson Santana>Que independente da ação,
+seja um botão e dispare um clique.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/294-0
+00:40:44.336 --> 00:40:50.576
+<v Allyson Santana>Nesse aqui a gente só consegue utilizar
+ele quando ele aciona um link.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/295-0
+00:40:52.256 --> 00:40:57.243
+<v Allyson Santana>Então, trazendo para isso aqui,
+esses botões tem link,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/295-1
+00:40:57.243 --> 00:40:59.056
+<v Allyson Santana>e esse aqui não tem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/296-0
+00:41:00.656 --> 00:41:04.656
+<v Allyson Santana>Então aqui seria click link e aqui seria
+todos os elementos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/297-0
+00:41:06.376 --> 00:41:06.896
+<v Allyson Santana>Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/298-0
+00:41:09.696 --> 00:41:10.576
+<v Allyson Santana>Alguma dúvida, gente?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/300-0
+00:41:13.136 --> 00:41:16.896
+<v Allyson Santana>Beleza. Então a gente vai ver aqui ó,
+engajamento do usuário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/299-0
+00:41:14.576 --> 00:41:14.816
+<v Cau&#227; Amaral>No.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/301-0
+00:41:18.336 --> 00:41:20.336
+<v Allyson Santana>A gente vai ter envio de formulário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/302-0
+00:41:21.496 --> 00:41:24.856
+<v Allyson Santana>profundidade de rolagem,
+visibilidade de elemento e vídeo do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/302-1
+00:41:24.856 --> 00:41:25.296
+<v Allyson Santana>YouTube.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/303-0
+00:41:26.656 --> 00:41:30.096
+<v Allyson Santana>É, vamos por parte, tá?
+Envio do formulário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/304-0
+00:41:33.056 --> 00:41:34.656
+<v Allyson Santana>A gente quando está fazendo tadeamento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/305-0
+00:41:35.776 --> 00:41:37.376
+<v Allyson Santana>A gente pede pra.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/306-0
+00:41:40.976 --> 00:41:46.656
+<v Allyson Santana>ser inserido quando a gente envia um
+formulário um lead generate, por exemplo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/307-0
+00:41:48.016 --> 00:41:48.336
+<v Allyson Santana>Right.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/308-0
+00:41:50.576 --> 00:41:51.056
+<v Cau&#227; Amaral>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/309-0
+00:41:50.976 --> 00:41:52.256
+<v Allyson Santana>Nesse caso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/310-0
+00:41:54.016 --> 00:42:00.656
+<v Allyson Santana>O envio de formulário ele ou é um evento
+nativo da configuração do site?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/311-0
+00:42:02.896 --> 00:42:03.616
+<v Allyson Santana>Or any.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/312-0
+00:42:04.656 --> 00:42:06.816
+<v Allyson Santana>configurado para disparar com essa
+nomenclatura.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/313-0
+00:42:08.576 --> 00:42:16.429
+<v Allyson Santana>E aí o GTM precisa identificar que aquela
+ação disparou um evento de envio de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/313-1
+00:42:16.429 --> 00:42:17.536
+<v Allyson Santana>formulário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/314-0
+00:42:18.616 --> 00:42:23.136
+<v Allyson Santana>A gente está com uma situação aqui que é
+uma página do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/315-0
+00:42:29.936 --> 00:42:30.656
+<v Allyson Santana>Cadê?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/316-0
+00:42:36.096 --> 00:42:36.936
+<v Allyson Santana>Best that you.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/317-0
+00:42:39.616 --> 00:42:40.656
+<v Allyson Santana>Essa página aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/318-0
+00:42:44.816 --> 00:42:46.016
+<v Allyson Santana>Esse formulário aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/319-0
+00:42:47.216 --> 00:42:52.816
+<v Allyson Santana>Ele dispara um evento que aciona com esse
+acionador aqui, envio de formulário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/320-0
+00:42:54.056 --> 00:42:54.416
+<v Eduardo Arantes>Mhm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/321-0
+00:42:54.096 --> 00:42:59.248
+<v Allyson Santana>Sendo que qual é a diferença desse
+acionador para a gente utilizar um evento</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/321-1
+00:42:59.248 --> 00:43:01.456
+<v Allyson Santana>personalizado como Lead Generate?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/322-0
+00:43:02.576 --> 00:43:05.789
+<v Allyson Santana>A diferença está na forma Como Ele É
+implementado,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/322-1
+00:43:05.789 --> 00:43:10.261
+<v Allyson Santana>geralmente envio de formulário,
+esses eventos aqui, que é form submit,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/322-2
+00:43:10.261 --> 00:43:13.536
+<v Allyson Santana>alguma coisa assim, eles são configurado,
+eles são.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/323-0
+00:43:14.976 --> 00:43:18.472
+<v Allyson Santana>Opção,
+ele é uma opção da página de como ela foi</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/323-1
+00:43:18.472 --> 00:43:22.181
+<v Allyson Santana>feita. Então,
+é como se fosse um evento que não tem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/323-2
+00:43:22.181 --> 00:43:27.603
+<v Allyson Santana>tanta regra para disparar. Então,
+tanto faz ele disparar somente na ação de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/323-3
+00:43:27.603 --> 00:43:30.456
+<v Allyson Santana>falta efetiva no envio desse formulário.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/324-0
+00:43:31.216 --> 00:43:33.696
+<v Allyson Santana>Como ele disparar faltando informação?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/325-0
+00:43:34.856 --> 00:43:36.496
+<v Allyson Santana>Então, por isso que a gente pede.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/326-0
+00:43:37.616 --> 00:43:41.531
+<v Allyson Santana>A implementação de forma personalizada na
+de acordo com aquele taguiamento que a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/326-1
+00:43:41.531 --> 00:43:43.851
+<v Allyson Santana>gente manda daquele jeito,
+daquele taguiamento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/326-2
+00:43:43.851 --> 00:43:46.219
+<v Allyson Santana>Então por isso que a gente pede é
+generate lead,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/326-3
+00:43:46.219 --> 00:43:49.456
+<v Allyson Santana>por isso que a gente pede aqueles
+parâmetros, porque dificilmente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/327-0
+00:43:50.576 --> 00:43:55.958
+<v Allyson Santana>Vai acontecer o disparo daquele evento
+sem existir de fato o envio do formulário,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/327-1
+00:43:55.958 --> 00:44:00.946
+<v Allyson Santana>enquanto que acionadores como esse aqui
+podem disparar sem nenhum critério.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/327-2
+00:44:00.946 --> 00:44:04.753
+<v Allyson Santana>A gente não sabe qual é o critério para
+esse aqui. Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/327-3
+00:44:04.753 --> 00:44:06.656
+<v Allyson Santana>para utilizar esse acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/328-0
+00:44:07.456 --> 00:44:12.168
+<v Allyson Santana>a gente precisa ter muita certeza que ele
+tá disparando somente na ação envio do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/328-1
+00:44:12.168 --> 00:44:16.880
+<v Allyson Santana>formulário mesmo tá eu já vi situações
+onde ele dispara no na tentativa do envio</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/328-2
+00:44:16.880 --> 00:44:21.649
+<v Allyson Santana>faltando informação já vi informações já
+vi vezes que ele dispara com informações</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/328-3
+00:44:21.649 --> 00:44:22.696
+<v Allyson Santana>completas mas tipo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/329-0
+00:44:23.056 --> 00:44:25.961
+<v Allyson Santana>Faltando um arroba do e-mail e mesmo
+assim ele dispara,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/329-1
+00:44:25.961 --> 00:44:29.125
+<v Allyson Santana>então a gente não tem o lead chegando lá
+na base do cliente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/329-2
+00:44:29.125 --> 00:44:31.615
+<v Allyson Santana>então é importante que a gente crie
+tagamentos,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/329-3
+00:44:31.615 --> 00:44:35.246
+<v Allyson Santana>que a gente faça implementações
+assertivas e não fazer implementações</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/329-4
+00:44:35.246 --> 00:44:35.816
+<v Allyson Santana>para fazer.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/330-0
+00:44:36.856 --> 00:44:37.296
+<v Allyson Santana>Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/331-0
+00:44:38.656 --> 00:44:39.616
+<v Allyson Santana>Alguma dúvida gente?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/332-0
+00:44:42.816 --> 00:44:43.376
+<v Cau&#227; Amaral>No, no.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/333-0
+00:44:44.016 --> 00:44:44.296
+<v Allyson Santana>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/334-0
+00:44:45.376 --> 00:44:50.006
+<v Allyson Santana>Vamos lá para profundidade de rolagem.
+Profundidade de rolagem é o bom e velho</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/334-1
+00:44:50.006 --> 00:44:50.416
+<v Allyson Santana>escrow.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/335-0
+00:44:51.776 --> 00:44:51.816
+<v Allyson Santana>Uh.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/336-0
+00:44:53.056 --> 00:44:56.576
+<v Allyson Santana>É quando a gente fala de profundidade de
+rolagem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/337-0
+00:44:59.136 --> 00:45:00.096
+<v Allyson Santana>A gente tem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/338-0
+00:45:01.936 --> 00:45:03.056
+<v Allyson Santana>Um percentual.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/339-0
+00:45:04.416 --> 00:45:04.456
+<v Allyson Santana>Uh.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/340-0
+00:45:06.336 --> 00:45:06.376
+<v Allyson Santana>Uh</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/341-0
+00:45:08.816 --> 00:45:08.976
+<v Allyson Santana>Bom.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/342-0
+00:45:10.056 --> 00:45:14.365
+<v Allyson Santana>A gente tem um percentual a ser atingido,
+a gente tem a opção de um percentual a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/342-1
+00:45:14.365 --> 00:45:15.056
+<v Allyson Santana>ser atingido.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/343-0
+00:45:16.016 --> 00:45:25.407
+<v Allyson Santana>exemplo estou nessa página tá e essa
+página eu tenho ó vou contar aqui tá uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/343-1
+00:45:25.407 --> 00:45:28.416
+<v Allyson Santana>duas três quatro rolagens</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/344-0
+00:45:29.856 --> 00:45:36.936
+<v Allyson Santana>Em tese, 25% para cada, concordam?
+Se eu não estou errado, 25% para cada, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/345-0
+00:45:38.496 --> 00:45:43.591
+<v Allyson Santana>Então, o que é que eu estou dizendo aqui?
+Se eu coloco esse acionador e eu quero</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/345-1
+00:45:43.591 --> 00:45:48.056
+<v Allyson Santana>mandar um evento para uma ferramenta como
+o meta, eu quero dizer assim</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/346-0
+00:45:49.136 --> 00:45:51.706
+<v Allyson Santana>A página,
+eu não vou ter conversão nenhuma na</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/346-1
+00:45:51.706 --> 00:45:52.096
+<v Allyson Santana>página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/347-0
+00:45:53.056 --> 00:45:55.696
+<v Allyson Santana>O que eu vou ter lá, eu vou ter.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/348-0
+00:46:03.056 --> 00:46:08.111
+<v Allyson Santana>Eu voltei lá um evento que dispara para
+mim sempre que o usuário visualizou 50%</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/348-1
+00:46:08.111 --> 00:46:13.481
+<v Allyson Santana>da minha página. Então o que eu vou fazer?
+Vou criar um acionador de profundidade de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/348-2
+00:46:13.481 --> 00:46:16.323
+<v Allyson Santana>rolagem.
+Vou ativar minha rolagem se vai ser</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/348-3
+00:46:16.323 --> 00:46:17.776
+<v Allyson Santana>vertical ou horizontal.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/349-0
+00:46:19.216 --> 00:46:23.096
+<v Allyson Santana>E aqui eu vou dizer qual a percentual que
+eu quero, vou dizer que vai ser 50%.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/350-0
+00:46:25.696 --> 00:46:30.643
+<v Allyson Santana>aí aqui eu vou dizer quando é que o meu
+acionador vai ser ativado se vai ser no</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/350-1
+00:46:30.643 --> 00:46:35.528
+<v Allyson Santana>carregamento do container se vai ser a
+partir do no Red se vai ser a partir da</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/350-2
+00:46:35.528 --> 00:46:39.856
+<v Allyson Santana>janela carregada tá isso aqui é uma opção
+que tem que ser determinada</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/351-0
+00:46:40.336 --> 00:46:44.552
+<v Allyson Santana>geralmente é a partir do carregamento do
+container, beleza? Ah,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/351-1
+00:46:44.552 --> 00:46:47.976
+<v Allyson Santana>eu vou fazer em algumas páginas e todas
+as páginas,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/351-2
+00:46:47.976 --> 00:46:53.180
+<v Allyson Santana>aí vem aquele negócio da variável lá.
+Eu vou dizer que eu quero que dispare só</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/351-3
+00:46:53.180 --> 00:46:55.616
+<v Allyson Santana>na minha page PF, que é igual a barra</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/352-0
+00:46:55.696 --> 00:46:57.456
+<v Allyson Santana>Bill Bill Bill Bill.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/353-0
+00:46:58.616 --> 00:47:02.348
+<v Allyson Santana>Beleza?
+Então isso seria um acionador de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/353-1
+00:47:02.348 --> 00:47:04.896
+<v Allyson Santana>profundidade de rolagem, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/354-0
+00:47:06.256 --> 00:47:07.696
+<v Allyson Santana>Visibilidade do elemento.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/355-0
+00:47:09.136 --> 00:47:12.828
+<v Allyson Santana>Esse acionador aqui de visibilidade de
+elemento,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/355-1
+00:47:12.828 --> 00:47:18.477
+<v Allyson Santana>ele é utilizado quando a gente quer
+disparar um sinal, uma tag, um evento,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/355-2
+00:47:18.477 --> 00:47:19.456
+<v Allyson Santana>alguma coisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/356-0
+00:47:20.496 --> 00:47:28.176
+<v Allyson Santana>para algum lugar onde eu queira sinalizar
+que tal coisa foi vista no site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/357-0
+00:47:29.296 --> 00:47:38.140
+<v Allyson Santana>Como assim, tal coisa? Um banner,
+um botão, uma imagem, qualquer coisa,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/357-1
+00:47:38.140 --> 00:47:41.456
+<v Allyson Santana>sendo que eu preciso saber.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/358-0
+00:47:42.736 --> 00:47:43.936
+<v Allyson Santana>o código do meu</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/359-0
+00:47:44.896 --> 00:47:49.320
+<v Allyson Santana>Da minha informação,
+no caso do meu elemento, se vai ser um ID,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/359-1
+00:47:49.320 --> 00:47:52.914
+<v Allyson Santana>se vai ser um CSS, se vai ser,
+o que é que vai ser?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/359-2
+00:47:52.914 --> 00:47:55.056
+<v Allyson Santana>Eu preciso ter essa informação.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/360-0
+00:47:56.136 --> 00:48:00.917
+<v Allyson Santana>Para poder por aqui, tá?
+Então digamos que eu quero dizer que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/360-1
+00:48:00.917 --> 00:48:01.456
+<v Allyson Santana>quando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/361-0
+00:48:02.976 --> 00:48:05.936
+<v Allyson Santana>Esse banner aqui, se for visto,
+eu quero disparar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/362-0
+00:48:07.016 --> 00:48:09.839
+<v Allyson Santana>O que é que eu vou ter aqui?
+Eu vou ter uma imagem,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/362-1
+00:48:09.839 --> 00:48:13.856
+<v Allyson Santana>então vou precisaria coletar o código
+disso aqui para poder colocar aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/363-0
+00:48:15.856 --> 00:48:21.575
+<v Allyson Santana>E aqui seria o código, tá? Ah,
+eu quero saber quando um botão disparar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/363-1
+00:48:21.575 --> 00:48:27.616
+<v Allyson Santana>Aí eu vou, pego o CSS do botão,
+coloco aqui. Quem usa isso? Quase ninguém.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/364-0
+00:48:28.656 --> 00:48:31.056
+<v Allyson Santana>Vai muito assim, muito específico, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/365-0
+00:48:32.976 --> 00:48:35.565
+<v Allyson Santana>Vídeo do YouTube Eu não sei se vocês já
+viram,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/365-1
+00:48:35.565 --> 00:48:38.428
+<v Allyson Santana>se vocês já entraram em uma página ou
+landing page,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/365-2
+00:48:38.428 --> 00:48:41.456
+<v Allyson Santana>onde dentro da página do site tem um
+vídeo do YouTube.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/367-0
+00:48:42.736 --> 00:48:48.176
+<v Allyson Santana>Já se depararam com isso? Pronto,
+tem gente que metrifica isso. Então</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/366-0
+00:48:44.656 --> 00:48:45.096
+<v Karlla Lana>Já.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/368-0
+00:48:50.256 --> 00:48:53.518
+<v Allyson Santana>Eu quero capturar se o meu vídeo foi
+iniciado, se ele foi concluído,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/368-1
+00:48:53.518 --> 00:48:54.416
+<v Allyson Santana>se ele foi pausado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/369-0
+00:48:55.456 --> 00:48:59.900
+<v Allyson Santana>O progresso dele,
+quantos por cento do vídeo ele foi, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/369-1
+00:48:59.900 --> 00:49:05.724
+<v Allyson Santana>Se eu marco progresso eu quero saber ou
+em porcentagem ou em tempo, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/369-2
+00:49:05.724 --> 00:49:11.776
+<v Allyson Santana>Então aqui a gente configura como isso
+quer que seja feito, tá? Então é muito.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/370-0
+00:49:11.856 --> 00:49:16.079
+<v Allyson Santana>peculiar também,
+aqui na eu nunca vi ninguém fazendo uso</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/370-1
+00:49:16.079 --> 00:49:17.856
+<v Allyson Santana>desse acionador, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/371-0
+00:49:20.176 --> 00:49:22.336
+<v Allyson Santana>Alguma dúvida sobre engajamento do
+usuário?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/372-0
+00:49:25.136 --> 00:49:25.456
+<v Karlla Lana>Não.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/373-0
+00:49:26.776 --> 00:49:27.256
+<v Allyson Santana>Please.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/374-0
+00:49:27.056 --> 00:49:27.616
+<v Cau&#227; Amaral>No, no.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/375-0
+00:49:29.056 --> 00:49:36.133
+<v Allyson Santana>é vamos um pouquinho para outros aqui
+agora que a gente já tá finalizando tá em</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/375-1
+00:49:36.133 --> 00:49:39.936
+<v Allyson Santana>outro gente a gente vai ter são coisas
+que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/376-0
+00:49:41.296 --> 00:49:45.376
+<v Allyson Santana>estão mais propícias a ser utilizadas do
+que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-0
+00:49:46.336 --> 00:49:50.228
+<v Allyson Santana>esse de clique e esse engajamento do
+usuário aqui dentro do projeto.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-1
+00:49:50.228 --> 00:49:53.950
+<v Allyson Santana>Por que Alisson? Como assim?
+Porque quando a gente tem o envio de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-2
+00:49:53.950 --> 00:49:58.518
+<v Allyson Santana>formulário a gente tem o generate lead,
+então entra em personalizado a gente não</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-3
+00:49:58.518 --> 00:50:01.620
+<v Allyson Santana>utiliza isso.
+Se a gente tem um clique a gente vai ter</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-4
+00:50:01.620 --> 00:50:04.609
+<v Allyson Santana>uma interação,
+então é personalizado a gente não vai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/377-5
+00:50:04.609 --> 00:50:05.736
+<v Allyson Santana>utilizar esse daqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/378-0
+00:50:06.656 --> 00:50:11.554
+<v Allyson Santana>esse daqui gente a gente vai utilizar no
+que eu chamo de tadeamento frágil que é</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/378-1
+00:50:11.554 --> 00:50:14.576
+<v Allyson Santana>quando a gente utiliza informação
+disponibilizada</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/379-0
+00:50:16.336 --> 00:50:22.186
+<v Allyson Santana>pelo que a gente tá vendo no site e não
+pelo que a gente tá na camada de pelo que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/379-1
+00:50:22.186 --> 00:50:24.896
+<v Allyson Santana>tá na camada de dados tá então em tese</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/380-0
+00:50:26.176 --> 00:50:30.496
+<v Allyson Santana>Esses acionadores aqui só vão ser
+utilizados mediante a avaliação.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/380-1
+00:50:30.496 --> 00:50:34.429
+<v Allyson Santana>Passar por mim, passar por Aline,
+passar pelo Felipe. Gente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/380-2
+00:50:34.429 --> 00:50:38.878
+<v Allyson Santana>faz interessante utilizar isso aqui,
+eu não estou conseguindo usar o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/380-3
+00:50:38.878 --> 00:50:41.456
+<v Allyson Santana>personalizar da camada de dados. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/382-0
+00:50:41.816 --> 00:50:44.796
+<v Allyson Santana>Então,
+bastante atenção quando for utilizar isso</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/382-1
+00:50:44.796 --> 00:50:47.410
+<v Allyson Santana>aqui,
+porque tudo isso pode ser alterado a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/382-2
+00:50:47.410 --> 00:50:50.876
+<v Allyson Santana>qualquer momento.
+Se o pessoal alterar um botão e já cai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/382-3
+00:50:50.876 --> 00:50:53.976
+<v Allyson Santana>por terra isso aqui.
+Diferente da camada de dados,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/382-4
+00:50:53.976 --> 00:50:57.016
+<v Allyson Santana>para alguém alterar a camada de dados é
+mais 500.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/383-0
+00:50:58.536 --> 00:50:58.656
+<v Allyson Santana>But</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/384-0
+00:50:59.896 --> 00:51:00.416
+<v Allyson Santana>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/386-0
+00:51:01.616 --> 00:51:02.336
+<v Allyson Santana>Sem dúvida, né?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/385-0
+00:51:01.696 --> 00:51:02.176
+<v Karlla Lana>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/387-0
+00:51:03.616 --> 00:51:05.216
+<v Allyson Santana>Vou avançar, tá? Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/388-0
+00:51:06.496 --> 00:51:09.296
+<v Allyson Santana>Vindo aqui para outros,
+a gente vai ter alteração de histórico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/389-0
+00:51:10.736 --> 00:51:12.816
+<v Allyson Santana>Que alteração de histórico,
+o próprio nome está dizendo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/390-0
+00:51:14.736 --> 00:51:17.819
+<v Allyson Santana>Existem alguns sites,
+inclusive esse da vivo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/390-1
+00:51:17.819 --> 00:51:21.438
+<v Allyson Santana>ele faz muito isso.
+A gente pede para o desenvolvedor</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/390-2
+00:51:21.438 --> 00:51:25.056
+<v Allyson Santana>implementar um page view quando a página
+é carregada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/391-0
+00:51:26.576 --> 00:51:30.794
+<v Allyson Santana>E eles têm um,
+eu não sei dizer se é uma tecnologia mais</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/391-1
+00:51:30.794 --> 00:51:35.456
+<v Allyson Santana>antiga, eu não sei o que é,
+mas quando eles colocam page view.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/392-0
+00:51:36.976 --> 00:51:42.576
+<v Allyson Santana>O PageView aparece na camada de dados,
+mas dentro do GTM aparece como alteração</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/392-1
+00:51:42.576 --> 00:51:43.416
+<v Allyson Santana>de história.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/393-0
+00:51:45.376 --> 00:51:45.856
+<v Allyson Santana>Então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/394-0
+00:51:47.376 --> 00:51:51.759
+<v Allyson Santana>Tô tentando usar o pageview,
+minha tag não tá disparando dentro do GTM,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/394-1
+00:51:51.759 --> 00:51:55.533
+<v Allyson Santana>mas eu tô vendo na camada de dados em
+produção, cheguei aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/394-2
+00:51:55.533 --> 00:51:58.576
+<v Allyson Santana>abri aqui e eu tô vendo que tá tendo um
+pageview.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/395-0
+00:52:00.736 --> 00:52:01.776
+<v Allyson Santana>que tá acontecendo?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/396-0
+00:52:02.936 --> 00:52:06.376
+<v Allyson Santana>faz o teste coloca o evento alteração de
+histórico e vamos ver se vai disparar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/397-0
+00:52:08.096 --> 00:52:13.308
+<v Allyson Santana>disparou pronto bateu uma charada então
+quando a gente fala de alteração de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/397-1
+00:52:13.308 --> 00:52:15.296
+<v Allyson Santana>histórico é a mesma coisa que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/398-0
+00:52:16.336 --> 00:52:21.970
+<v Allyson Santana>uma nova visualização de página.
+Não necessariamente vai ser alteração de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/398-1
+00:52:21.970 --> 00:52:27.450
+<v Allyson Santana>histórico porque existem alguns stories
+que são nativos do GTM e não se</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/398-2
+00:52:27.450 --> 00:52:31.256
+<v Allyson Santana>caracterizam com um page view da camada
+de dados.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/399-0
+00:52:31.536 --> 00:52:34.628
+<v Allyson Santana>Então,
+primeiro a gente vai testar o PageView e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/399-1
+00:52:34.628 --> 00:52:38.557
+<v Allyson Santana>depois ainda não funcionou.
+Vamos ver se está disparando por</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/399-2
+00:52:38.557 --> 00:52:42.616
+<v Allyson Santana>alteração de histórico.
+Isso é um evento que às vezes ele fica</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/399-3
+00:52:42.616 --> 00:52:45.256
+<v Allyson Santana>oculto e ele só aparece se você usar ele.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/400-0
+00:52:46.336 --> 00:52:49.737
+<v Allyson Santana>Aí aqui vem aquela coisa,
+todas as alterações ou algumas alterações,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/400-1
+00:52:49.737 --> 00:52:52.496
+<v Allyson Santana>aí a gente vai fazer aquele filtro lá com
+as variáveis.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/401-0
+00:52:54.736 --> 00:52:55.456
+<v Allyson Santana>OK, gente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/402-0
+00:52:58.056 --> 00:52:58.496
+<v Allyson Santana>Delete.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/404-0
+00:52:58.656 --> 00:53:02.637
+<v Karlla Lana>Esse eu fiquei,
+eu não entendi muito bem não, Alisson,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/403-0
+00:52:59.696 --> 00:53:00.176
+<v Eduardo Arantes>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/405-0
+00:53:02.496 --> 00:53:05.247
+<v Allyson Santana>Não? Beleza, vou explicar de novo.
+Vamos lá,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/404-1
+00:53:02.637 --> 00:53:03.216
+<v Karlla Lana>pode ir.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/405-1
+00:53:05.247 --> 00:53:08.976
+<v Allyson Santana>a gente pediu para o desenvolvedor
+implementar um page view.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/406-0
+00:53:10.016 --> 00:53:12.438
+<v Allyson Santana>Certo? Lá no tadeamento,
+lá colocou um page view,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/406-1
+00:53:12.438 --> 00:53:15.536
+<v Allyson Santana>aquela figurinha lá do page view que você
+colocou lá, verdinho.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/407-0
+00:53:16.816 --> 00:53:17.096
+<v Allyson Santana>Good.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/408-0
+00:53:19.136 --> 00:53:24.496
+<v Allyson Santana>Ele voltou pra gente e disse ó galera,
+tá implementado, faça um teste</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/409-0
+00:53:25.936 --> 00:53:29.758
+<v Allyson Santana>Aí a gente vai, faz o teste,
+entra na camada de dados,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/409-1
+00:53:29.758 --> 00:53:33.856
+<v Allyson Santana>carrega a página, aí viu, disparou,
+está aqui o page view.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/410-0
+00:53:35.536 --> 00:53:36.736
+<v Allyson Santana>Eu acho que esse aqui é assim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/411-0
+00:53:41.696 --> 00:53:42.736
+<v Eduardo Arantes>Eu nunca usei isso daí.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/412-0
+00:53:43.776 --> 00:53:44.016
+<v Allyson Santana>Yes.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/413-0
+00:53:46.576 --> 00:53:50.336
+<v Allyson Santana>Esse aqui eu tenho quase certeza que ele
+é assim. Aqui, ele é assim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/414-0
+00:53:51.296 --> 00:53:55.027
+<v Allyson Santana>Tá vendo que tem aqui o page?
+Tem o objeto page, tem o objeto user,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/414-1
+00:53:55.027 --> 00:53:57.056
+<v Allyson Santana>mas ele não aparece o nome page view.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/415-0
+00:53:58.736 --> 00:54:01.278
+<v Allyson Santana>Se for no GTM,
+pode procurar o GTM desse aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/415-1
+00:54:01.278 --> 00:54:04.576
+<v Allyson Santana>fazer um debug que ele vai estar como
+operação de histórico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/416-0
+00:54:05.536 --> 00:54:06.816
+<v Allyson Santana>Então, cara, o que eu estou dizendo?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/417-0
+00:54:08.016 --> 00:54:09.936
+<v Allyson Santana>Voltou para a gente, a gente chegou aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/418-0
+00:54:11.296 --> 00:54:15.189
+<v Allyson Santana>E aí view que tá tendo igual a esse aqui,
+digamos que seja esse aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/418-1
+00:54:15.189 --> 00:54:18.971
+<v Allyson Santana>E aí tu viu o objeto page,
+tu viu o objeto user de acordo com o que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/418-2
+00:54:18.971 --> 00:54:23.087
+<v Allyson Santana>tu pediu no teu event page view,
+mas ele não necessariamente vai aparecer</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/418-3
+00:54:23.087 --> 00:54:26.256
+<v Allyson Santana>como page view aqui,
+às vezes ele pode até aparecer, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/419-0
+00:54:27.296 --> 00:54:31.136
+<v Allyson Santana>Mas quando você vai implementar no Tag
+Manager que você vem pra aqui, ó.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/420-0
+00:54:32.376 --> 00:54:33.536
+<v Allyson Santana>Você vai fazer um debug?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/422-0
+00:54:42.016 --> 00:54:44.896
+<v Allyson Santana>Isso aqui não vai funcionar, tá?
+É só para ilustrar para vocês.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/423-0
+00:54:48.896 --> 00:54:50.896
+<v Allyson Santana>Aqui é o que a gente chama de trilha de
+resumo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/424-0
+00:54:52.176 --> 00:54:52.256
+<v Allyson Santana>So.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/425-0
+00:54:53.536 --> 00:54:58.327
+<v Allyson Santana>Aqui apareceria os eventos que a gente
+pede quando manda o page view e tal,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/425-1
+00:54:58.327 --> 00:54:59.776
+<v Allyson Santana>eles vão aparecer aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/426-0
+00:55:00.816 --> 00:55:05.438
+<v Allyson Santana>Beleza?
+Então digamos que aqui não apareceu o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/426-1
+00:55:05.438 --> 00:55:09.456
+<v Allyson Santana>page view, mas aqui ele está aparecendo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/427-0
+00:55:11.296 --> 00:55:15.456
+<v Allyson Santana>Então, o que eu estou dizendo?
+Em vez de utilizar o evento, o acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/428-0
+00:55:18.176 --> 00:55:21.056
+<v Allyson Santana>igual que a gente fez lá que vocês
+fizeram personalizado</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/429-0
+00:55:24.576 --> 00:55:24.976
+<v Allyson Santana>You.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/430-0
+00:55:26.056 --> 00:55:27.456
+<v Allyson Santana>Vocês vão utilizar isso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/431-0
+00:55:28.496 --> 00:55:29.536
+<v Allyson Santana>Alteração de histórico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/432-0
+00:55:31.376 --> 00:55:35.136
+<v Allyson Santana>E aí vão salvar,
+colocar na tag e vão ver se vai funcionar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/433-0
+00:55:36.936 --> 00:55:41.000
+<v Allyson Santana>Porque essa alteração de histórico
+significa o page view.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/433-1
+00:55:41.000 --> 00:55:45.274
+<v Allyson Santana>O que é o page view?
+Page view é uma visualização de página,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/433-2
+00:55:45.274 --> 00:55:47.376
+<v Allyson Santana>certo? Alteração de histórico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/434-0
+00:55:48.576 --> 00:55:52.556
+<v Allyson Santana>também é uma visualização de página,
+ou seja, eu estou alterando a minha rota.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/434-1
+00:55:52.556 --> 00:55:56.233
+<v Allyson Santana>Eu estou saindo de uma página,
+tô indo para outra, tô saindo uma página,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/434-2
+00:55:56.233 --> 00:55:59.154
+<v Allyson Santana>tô indo para outra.
+Então ele funciona como um page view,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/434-3
+00:55:59.154 --> 00:56:00.816
+<v Allyson Santana>sendo que no formato mais antigo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/435-0
+00:56:02.016 --> 00:56:04.496
+<v Allyson Santana>tá? Então pra que nem tudo se perca</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/436-0
+00:56:08.016 --> 00:56:10.434
+<v Allyson Santana>Então,
+nem como já que nem para que nem tudo se</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/436-1
+00:56:10.434 --> 00:56:10.736
+<v Allyson Santana>perca.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/437-0
+00:56:12.096 --> 00:56:15.642
+<v Allyson Santana>A gente vai e utiliza isso,
+mas aí tudo é teste, tá? Ah,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/437-1
+00:56:15.642 --> 00:56:19.125
+<v Allyson Santana>não tá disparando.
+Aí eu vou pedir para o desenvolvedor</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/437-2
+00:56:19.125 --> 00:56:21.861
+<v Allyson Santana>dizer assim, ó,
+tem alguma coisa errada aí,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/437-3
+00:56:21.861 --> 00:56:22.856
+<v Allyson Santana>precisa ajustar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/438-0
+00:56:24.256 --> 00:56:26.016
+<v Allyson Santana>Deu pra entender um pouquinho melhor?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/439-0
+00:56:26.896 --> 00:56:27.216
+<v Eduardo Arantes>Thing.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/440-0
+00:56:28.216 --> 00:56:28.576
+<v Karlla Lana>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/441-0
+00:56:29.296 --> 00:56:30.336
+<v Allyson Santana>Bill. Bill.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/442-0
+00:56:33.296 --> 00:56:34.576
+<v Allyson Santana>Erro do JavaScript hoje.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/445-0
+00:56:33.376 --> 00:56:38.896
+<v Karlla Lana>Aqui no BTG se usa esse essa alteração de
+histórico.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/444-0
+00:56:37.456 --> 00:56:38.896
+<v Allyson Santana>Não vi em nenhum ainda.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/447-0
+00:56:39.976 --> 00:56:42.336
+<v Allyson Santana>Não vi nenhum ainda.
+Isso aqui se usa muito em SPA.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/446-0
+00:56:40.656 --> 00:56:41.616
+<v Aline Lima>Gente!</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/449-0
+00:56:43.216 --> 00:56:47.568
+<v Aline Lima>É isso que eu ia falar,
+isso aqui é essa alteração de histórico e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/449-1
+00:56:47.568 --> 00:56:50.336
+<v Aline Lima>download a gente usa quando um site é SPA.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/451-0
+00:56:51.536 --> 00:56:53.296
+<v Aline Lima>Pelo menos que eu vi, é.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/450-0
+00:56:52.496 --> 00:56:52.656
+<v Allyson Santana>A.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/452-0
+00:56:54.576 --> 00:56:58.895
+<v Allyson Santana>SPA é aquele que eu falei, né?
+Que são várias coisas dentro de uma única</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/452-1
+00:56:58.895 --> 00:57:03.747
+<v Allyson Santana>página. São várias, várias coisas não,
+desculpa. São várias alterações de página.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/452-2
+00:57:03.747 --> 00:57:07.296
+<v Allyson Santana>Tem que ficar dando vários page views
+dentro de uma só. Aí.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/454-0
+00:57:07.056 --> 00:57:10.336
+<v Eduardo Arantes>Mas, ainda assim,
+é muito específico de usar isso daí, tipo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/453-0
+00:57:10.856 --> 00:57:11.056
+<v Allyson Santana>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/455-0
+00:57:12.096 --> 00:57:13.696
+<v Allyson Santana>Mas in vivo eu usei muito, viu?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/456-0
+00:57:15.376 --> 00:57:16.416
+<v Allyson Santana>E vivo eu usei muito.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/457-0
+00:57:15.616 --> 00:57:16.336
+<v Eduardo Arantes>Nunca say, man.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/458-0
+00:57:17.296 --> 00:57:20.429
+<v Allyson Santana>Tipo, em páginas mais antigas mesmo,
+checkout Express,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/458-1
+00:57:20.429 --> 00:57:24.016
+<v Allyson Santana>que a galera não dá manutenção faz um
+tempo, eu usei muito lá.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/460-0
+00:57:25.776 --> 00:57:29.409
+<v Aline Lima>O pessoal do TikTok,
+quando tinha um base code e dava um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/459-0
+00:57:26.096 --> 00:57:26.576
+<v Allyson Santana>Is it?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/460-1
+00:57:29.409 --> 00:57:32.341
+<v Aline Lima>problema,
+às vezes colocava como alteração do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/460-2
+00:57:32.341 --> 00:57:33.296
+<v Aline Lima>histórico, mas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/462-0
+00:57:33.296 --> 00:57:35.336
+<v Allyson Santana>E aí funcionava, né? Em vez do pageview,
+né?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/461-0
+00:57:34.976 --> 00:57:35.456
+<v Aline Lima>É.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/463-0
+00:57:37.696 --> 00:57:39.376
+<v Allyson Santana>mas assim é muito peculiar tá gente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/464-0
+00:57:37.776 --> 00:57:41.056
+<v Aline Lima>mas assim a gente não recomendava é a
+gente não recomendava muito</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/465-0
+00:57:42.336 --> 00:57:45.556
+<v Allyson Santana>É muito, é muito peculiar,
+mas é praticamente a mesma coisa do</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/465-1
+00:57:45.556 --> 00:57:46.016
+<v Allyson Santana>terrível.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/466-0
+00:57:47.216 --> 00:57:51.056
+<v Allyson Santana>beleza vocês vão ver ele disparando na
+camada de dados mas GTM ele não aparece</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/467-0
+00:57:55.456 --> 00:57:58.896
+<v Allyson Santana>então vindo para aqui ó erro de JavaScript</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/468-0
+00:58:00.176 --> 00:58:04.439
+<v Allyson Santana>Isso aqui é um tiro no pé,
+porque a quantidade de coisa que tem de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/468-1
+00:58:04.439 --> 00:58:05.456
+<v Allyson Santana>erro aqui vezes.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/469-0
+00:58:10.256 --> 00:58:10.496
+<v Allyson Santana>There.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/470-0
+00:58:11.816 --> 00:58:11.936
+<v Allyson Santana>Well</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/471-0
+00:58:16.016 --> 00:58:21.567
+<v Allyson Santana>Esses amarelo, isso é erro,
+tem os em vermelho, isso é tudo erro,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/471-1
+00:58:21.567 --> 00:58:22.576
+<v Allyson Santana>então assim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/472-0
+00:58:24.016 --> 00:58:28.976
+<v Allyson Santana>Eu não sei nem porque geralmente se
+utiliza esse esse acionador.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/473-0
+00:58:30.816 --> 00:58:33.136
+<v Allyson Santana>quando você quer ver um erro disparando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/474-0
+00:58:34.656 --> 00:58:38.082
+<v Allyson Santana>Sendo que se tu quer ver o erro de parada,
+basta tu abrir o site.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/474-1
+00:58:38.082 --> 00:58:41.455
+<v Allyson Santana>Só se for um erro assim muito específico,
+tiver muito escondido.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/474-2
+00:58:41.455 --> 00:58:44.362
+<v Allyson Santana>E aí você vai ver aqui,
+se você colocar alguns erros de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/474-3
+00:58:44.362 --> 00:58:47.164
+<v Allyson Santana>JavaScript,
+aí você vai criar uma variável para poder</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/474-4
+00:58:47.164 --> 00:58:49.136
+<v Allyson Santana>coletar essa informação e dizer assim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/475-0
+00:58:49.856 --> 00:58:54.027
+<v Allyson Santana>Se essa variável que coletou, por exemplo,
+eu quero um cook de sessão,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/475-1
+00:58:54.027 --> 00:58:57.551
+<v Allyson Santana>quando na sessão disparar um erro X que
+contenha isso aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/475-2
+00:58:57.551 --> 00:59:01.545
+<v Allyson Santana>dispara para mim a minha tag,
+aí eu vou saber que teve um erro, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/475-3
+00:59:01.545 --> 00:59:05.656
+<v Allyson Santana>Mas eu nunca vi ninguém utilizando isso
+aqui, nem em outras empresas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/476-0
+00:59:07.336 --> 00:59:07.696
+<v Allyson Santana>Bill is.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/477-0
+00:59:08.816 --> 00:59:12.787
+<v Allyson Santana>É evento personalizado, vocês já viram?
+Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/477-1
+00:59:12.787 --> 00:59:19.124
+<v Allyson Santana>tudo que está de forma personalizada
+precisa ser evento personalizado. Ah,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/477-2
+00:59:19.124 --> 00:59:25.376
+<v Allyson Santana>eu tenho um evento que se a gente colocar
+esse aqui, envio de formulário,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/478-0
+00:59:26.576 --> 00:59:27.456
+<v Allyson Santana>O GTM.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/479-0
+00:59:28.656 --> 00:59:33.776
+<v Allyson Santana>E ele caracteriza como GTM ponto form
+submit aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/480-0
+00:59:35.776 --> 00:59:42.821
+<v Allyson Santana>ele dá é gtm.formsubmit, é porque enfim,
+não tem um site para testar aqui para</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/480-1
+00:59:42.821 --> 00:59:49.776
+<v Allyson Santana>vocês, mas ele dá como gtm.formsubmit,
+que é o envio de formulário, sendo que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/481-0
+00:59:50.776 --> 00:59:51.256
+<v Allyson Santana>S.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/482-0
+00:59:52.416 --> 00:59:58.576
+<v Allyson Santana>Tem sites que vai ter um o evento chamado
+que vai se chamar assim forme.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/483-0
+01:00:00.016 --> 01:00:00.936
+<v Allyson Santana>Subnumit.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/484-0
+01:00:02.976 --> 01:00:05.696
+<v Allyson Santana>E o do GTM, SGTM ponto.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/485-0
+01:00:07.656 --> 01:00:08.176
+<v Allyson Santana>Come.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/486-0
+01:00:12.096 --> 01:00:15.799
+<v Allyson Santana>Qual a diferença?
+A diferença é estar no GTM ponto.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/486-1
+01:00:15.799 --> 01:00:18.576
+<v Allyson Santana>Quando tem o GTM ponto é nativo do GTM.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/487-0
+01:00:19.976 --> 01:00:22.096
+<v Allyson Santana>Quando não tem, é personalizado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/488-0
+01:00:23.376 --> 01:00:23.696
+<v Allyson Santana>Então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/489-0
+01:00:24.856 --> 01:00:25.856
+<v Allyson Santana>Vocês vão ver aqui?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/490-0
+01:00:29.376 --> 01:00:35.269
+<v Allyson Santana>na trilha aqui quando ele dispara depois
+eu vou pegar um exemplo para vocês na</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/490-1
+01:00:35.269 --> 01:00:41.384
+<v Allyson Santana>próxima aula vai ter mais exemplo vocês
+vão ver tá aí vocês vão ver que na trilha</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/490-2
+01:00:41.384 --> 01:00:43.696
+<v Allyson Santana>que tem aqui vai existir o gtm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/491-0
+01:00:44.856 --> 01:00:50.888
+<v Allyson Santana>Alguma coisa, GTM.don Red, GTM.
+Windowload, GTM. Então quando tem GTM.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/491-1
+01:00:50.888 --> 01:00:55.900
+<v Allyson Santana>Vocês vão conseguir utilizar todos esses
+acionadores aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/491-2
+01:00:55.900 --> 01:01:02.016
+<v Allyson Santana>desse verde aqui para cima. Se tiver GTM.
+don Red, é o Don pronto. GTM.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/493-0
+01:01:02.096 --> 01:01:08.208
+<v Allyson Santana>initializations e GTM ponto clique então
+tudo isso vocês vão conseguir utilizar se</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/493-1
+01:01:08.208 --> 01:01:11.816
+<v Allyson Santana>não tiver o GTM ponto antes evento
+personalizado</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/494-0
+01:01:13.176 --> 01:01:15.936
+<v Allyson Santana>Beleza? Se é evento personalizado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/495-0
+01:01:16.816 --> 01:01:21.332
+<v Allyson Santana>Aí é aquilo que você já sabe,
+eu vou ter o purchase,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/495-1
+01:01:21.332 --> 01:01:23.376
+<v Allyson Santana>eu vou ter o Edson Card.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/496-0
+01:01:26.176 --> 01:01:31.296
+<v Allyson Santana>Ah, o desenvolvedor subiu errado,
+subiu o edito carte com o P maiúsculo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/497-0
+01:01:33.136 --> 01:01:36.271
+<v Allyson Santana>É personalizado,
+se não quiser mandar ele ajustar e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/497-1
+01:01:36.271 --> 01:01:37.536
+<v Allyson Santana>personalizar. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/498-0
+01:01:39.456 --> 01:01:41.936
+<v Allyson Santana>Alguma dúvida gente? Seu personalizado?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/499-0
+01:01:43.776 --> 01:01:43.976
+<v Karlla Lana>Não.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/501-0
+01:01:44.496 --> 01:01:47.456
+<v Allyson Santana>Ninguém tem dúvida, né? Beleza!</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/500-0
+01:01:44.816 --> 01:01:45.096
+<v Cau&#227; Amaral>No.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/502-0
+01:01:48.816 --> 01:01:53.456
+<v Allyson Santana>Aqui!
+Eu já vi uma galera utilizando isso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/503-0
+01:01:54.496 --> 01:01:58.576
+<v Allyson Santana>Sendo que isso é muito funcional,
+mas a gente tem que ter muito cuidado.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/505-0
+01:01:59.416 --> 01:02:04.669
+<v Allyson Santana>O que é que ele está fazendo aqui?
+Eu já vi já assim, as vezes que eu vi,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/504-0
+01:02:00.496 --> 01:02:01.936
+<v Eduardo Arantes>Vixe, eu nunca vi também.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/505-1
+01:02:04.669 --> 01:02:09.425
+<v Allyson Santana>algumas vezes fez sentido,
+outras vezes tinha coisa que não estava</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/505-2
+01:02:09.425 --> 01:02:11.696
+<v Allyson Santana>disparando por conta disso aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/506-0
+01:02:13.296 --> 01:02:17.111
+<v Allyson Santana>É um grupo de acionadores,
+o próprio nome está dizendo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/506-1
+01:02:17.111 --> 01:02:21.062
+<v Allyson Santana>não tenho como enfeitar. Então,
+o que é que eu vou dizer?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/506-2
+01:02:21.062 --> 01:02:26.035
+<v Allyson Santana>Ele vai disparar quando for ao page,
+quando for o consent e quando for o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/506-3
+01:02:26.035 --> 01:02:27.056
+<v Allyson Santana>initialization.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/507-0
+01:02:30.016 --> 01:02:31.776
+<v Allyson Santana>Quando essas três?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/508-0
+01:02:33.056 --> 01:02:35.776
+<v Allyson Santana>ações acontecerem ao mesmo tempo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/510-0
+01:02:37.456 --> 01:02:43.696
+<v Allyson Santana>ao pages tá vendo i aqui não é ou não tá
+gente não é ou não isso aqui tem que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/510-1
+01:02:43.696 --> 01:02:49.776
+<v Allyson Santana>acontecer para o meu para minha tag
+disparar então por exemplo eu tenho que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/509-0
+01:02:46.496 --> 01:02:46.736
+<v Eduardo Arantes>The.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/510-2
+01:02:49.776 --> 01:02:50.656
+<v Allyson Santana>disparar um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/511-0
+01:02:51.616 --> 01:02:55.469
+<v Allyson Santana>Eu quero te parar, sei lá,
+uma conversão que se chama lá é venda</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/511-1
+01:02:55.469 --> 01:02:58.136
+<v Allyson Santana>Estrela,
+e aí a minha venda Estrela vai ser.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/512-0
+01:02:59.216 --> 01:03:02.785
+<v Allyson Santana>É,
+vai ser quando o meu evento é tocar e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/512-1
+01:03:02.785 --> 01:03:07.136
+<v Allyson Santana>disparar,
+quando o meu viu item e o meu viu item.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/513-0
+01:03:08.256 --> 01:03:12.416
+<v Allyson Santana>for o meu item name for um item específico</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/514-0
+01:03:14.176 --> 01:03:20.270
+<v Allyson Santana>que é o que tem aqui, por exemplo,
+digamos que isso aqui fosse um item name,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/514-1
+01:03:20.270 --> 01:03:25.809
+<v Allyson Santana>fosse igual a estrela amarela e todos os
+outros eventos acontecessem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/514-2
+01:03:25.809 --> 01:03:28.816
+<v Allyson Santana>Então quando eu disparasse um EtoCart,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/515-0
+01:03:29.056 --> 01:03:35.168
+<v Allyson Santana>um bege checkout e um purchase todos na
+mesma página né ou ao mesmo tempo a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/515-1
+01:03:35.168 --> 01:03:41.602
+<v Allyson Santana>depender da regra de disparo Mas aí tem
+que ter muito cuidado com isso aqui tem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/515-2
+01:03:41.602 --> 01:03:44.336
+<v Allyson Santana>que fazer muito bem feito porque ó</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/516-0
+01:03:45.016 --> 01:03:49.830
+<v Allyson Santana>Você consegue modificar muita coisa.
+E também como você consegue modificar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/516-1
+01:03:49.830 --> 01:03:52.654
+<v Allyson Santana>para dar uma ******,
+isso aqui é rapidinho.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/516-2
+01:03:52.654 --> 01:03:57.660
+<v Allyson Santana>Então façam o básico, façam bem feito.
+Depois vocês vão estudando e evoluindo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/516-3
+01:03:57.660 --> 01:03:59.136
+<v Allyson Santana>para os mais complexos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/517-0
+01:04:00.456 --> 01:04:03.216
+<v Allyson Santana>Beleza? Alguma dúvida sobre isso aqui,
+pessoal?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/518-0
+01:04:05.696 --> 01:04:05.856
+<v Eduardo Arantes>No.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/519-0
+01:04:08.016 --> 01:04:13.531
+<v Allyson Santana>E por último, e não menos importante,
+o evento de timer.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/519-1
+01:04:13.531 --> 01:04:20.496
+<v Allyson Santana>Esse evento de timer a gente usa quando a
+gente quer metrificar o tempo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/520-0
+01:04:21.216 --> 01:04:23.736
+<v Allyson Santana>do usuário dentro de uma página,
+por exemplo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/521-0
+01:04:24.896 --> 01:04:31.016
+<v Allyson Santana>tá? Então a gente vai conseguir colocar,
+a gente vai colocar aqui, ó.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/522-0
+01:04:32.816 --> 01:04:34.416
+<v Allyson Santana>O número de milissegundos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/523-0
+01:04:35.776 --> 01:04:39.829
+<v Allyson Santana>Se eu não me engano isso aqui,
+quando o usuário é entre um evento e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/523-1
+01:04:39.829 --> 01:04:41.616
+<v Allyson Santana>outro, tá? E aqui é um limite.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/524-0
+01:04:42.576 --> 01:04:44.958
+<v Allyson Santana>Beleza?
+Aí aqui a gente vai conseguir colocar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/524-1
+01:04:44.958 --> 01:04:46.096
+<v Allyson Santana>variável, criar regra.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/525-0
+01:04:47.376 --> 01:04:49.776
+<v Allyson Santana>E aqui a gente vai.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/526-0
+01:04:50.736 --> 01:04:56.156
+<v Allyson Santana>colocar aquele negócio sobre as páginas,
+se a gente quiser filtrar por página ou</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/526-1
+01:04:56.156 --> 01:05:01.173
+<v Allyson Santana>quiser algum filtro adicional. Beleza?
+Aqui precisa ser variável de tempo,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/526-2
+01:05:01.173 --> 01:05:05.856
+<v Allyson Santana>precisa criar-se algumas variáveis de
+tempo. Existem alguns opcionais</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/527-0
+01:05:06.176 --> 01:05:09.896
+<v Allyson Santana>para ser ativadas,
+assim como as variáveis incorporadas de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/527-1
+01:05:09.896 --> 01:05:12.797
+<v Allyson Santana>Click Element, Click Class, Click ID,
+beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/527-2
+01:05:12.797 --> 01:05:16.138
+<v Allyson Santana>Elas precisam ser ativadas para ser
+utilizadas aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/527-3
+01:05:16.138 --> 01:05:19.606
+<v Allyson Santana>E esse filtro aqui de baixo é um filtro
+de mais geral,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/527-4
+01:05:19.606 --> 01:05:23.136
+<v Allyson Santana>e aí vocês conseguem adicionar qualquer
+outra variável.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/528-0
+01:05:23.376 --> 01:05:24.016
+<v Allyson Santana>para filtrar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/529-0
+01:05:25.456 --> 01:05:25.936
+<v Allyson Santana>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/530-0
+01:05:27.136 --> 01:05:30.982
+<v Allyson Santana>E só mais uma coisa importante,
+sempre que vocês criarem alguma coisa,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/530-1
+01:05:30.982 --> 01:05:32.336
+<v Allyson Santana>coloquem dentro da pasta.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/531-0
+01:05:34.096 --> 01:05:34.656
+<v Allyson Santana>Is here?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/532-0
+01:05:38.056 --> 01:05:39.056
+<v Allyson Santana>Alguma dúvida pessoal?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/533-0
+01:05:42.416 --> 01:05:43.056
+<v Allyson Santana>Lisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/534-0
+01:05:42.496 --> 01:05:43.536
+<v Cau&#227; Amaral>Tranquilo até então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/535-0
+01:05:45.456 --> 01:05:48.285
+<v Allyson Santana>a gente está se estendendo mais um
+pouquinho porque a gente passou um</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/535-1
+01:05:48.285 --> 01:05:49.416
+<v Allyson Santana>pouquinho para poder começar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/536-0
+01:05:50.416 --> 01:05:54.905
+<v Allyson Santana>Mas aí estamos acabando já aqui.
+Em variáveis pessoal,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/536-1
+01:05:54.905 --> 01:06:00.945
+<v Allyson Santana>aí vai muito daquilo que eu falei.
+Existem as variáveis incorporadas, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/536-2
+01:06:00.945 --> 01:06:06.576
+<v Allyson Santana>São essas aqui que precisam ser ativadas.
+Lembra lá de visibilidade.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/537-0
+01:06:08.096 --> 01:06:13.126
+<v Allyson Santana>E aí é o percentual de visibilidade,
+percentual de tempo na tela, scroll,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/537-1
+01:06:13.126 --> 01:06:18.020
+<v Allyson Santana>direção de scroll, de vídeo,
+tem várias coisas aqui. Um novo histórico,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/537-2
+01:06:18.020 --> 01:06:22.030
+<v Allyson Santana>o histórico antigo,
+isso aqui é para aquelas alterações de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/537-3
+01:06:22.030 --> 01:06:24.816
+<v Allyson Santana>histórico, de formulário, forma elemento,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/538-0
+01:06:24.856 --> 01:06:28.016
+<v Allyson Santana>Então, tudo aquilo que eu falei,
+ele vem com algumas básicas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/539-0
+01:06:29.216 --> 01:06:32.243
+<v Allyson Santana>acionadas,
+mas vocês podem acionar as outras para</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/539-1
+01:06:32.243 --> 01:06:33.696
+<v Allyson Santana>poder fazer uso, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/540-0
+01:06:34.976 --> 01:06:40.122
+<v Allyson Santana>E aqui vem as personalizadas.
+Nessas variáveis personalizadas a gente</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/540-1
+01:06:40.122 --> 01:06:45.268
+<v Allyson Santana>tem todos esses tipos de variáveis.
+Então depois entrem no container,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/540-2
+01:06:45.268 --> 01:06:50.488
+<v Allyson Santana>pulsem e perguntem e mandem dúvidas.
+Mas aqui a gente consegue criar a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/540-3
+01:06:50.488 --> 01:06:51.296
+<v Allyson Santana>variável de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/541-0
+01:06:51.456 --> 01:06:54.495
+<v Allyson Santana>Cook,
+o que é que uma variável de cook faz?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/541-1
+01:06:54.495 --> 01:06:57.671
+<v Allyson Santana>Ela vai coletar uma informação para você,
+tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/541-2
+01:06:57.671 --> 01:07:00.709
+<v Allyson Santana>Então digamos que eu tenho essa
+informação,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/541-3
+01:07:00.709 --> 01:07:03.056
+<v Allyson Santana>entrei aqui e eu estou precisando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/542-0
+01:07:04.576 --> 01:07:07.056
+<v Allyson Santana>Eu estou precisando.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/543-0
+01:07:16.656 --> 01:07:19.584
+<v Allyson Santana>Não tem nada implementado nesse site
+também.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/543-1
+01:07:19.584 --> 01:07:23.682
+<v Allyson Santana>Digamos que a gente precisasse coletar o
+ID do usuário do GA4.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/543-2
+01:07:23.682 --> 01:07:27.195
+<v Allyson Santana>Cada sessão do usuário do GA4 ele ganha
+um client ID.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/543-3
+01:07:27.195 --> 01:07:30.382
+<v Allyson Santana>Então se tivesse o GA4 implementado essa
+página,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/543-4
+01:07:30.382 --> 01:07:35.456
+<v Allyson Santana>existiria uma informação aqui onde a
+gente conseguiria pegar o nome do cookie</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/544-0
+01:07:36.176 --> 01:07:41.445
+<v Allyson Santana>No caso, o cookie da sessão aqui,
+copiar e criar um aqui dentro. Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/544-1
+01:07:41.445 --> 01:07:45.616
+<v Allyson Santana>cookie primário,
+como é o nome do meu cookie? Esse aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/545-0
+01:07:48.176 --> 01:07:49.136
+<v Allyson Santana>It's not a copian.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/546-0
+01:07:52.736 --> 01:07:54.816
+<v Allyson Santana>esse aqui então sempre aqui</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/547-0
+01:07:56.096 --> 01:08:00.041
+<v Allyson Santana>eu chegar nessa página,
+ele vai me trazer o que é que uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/547-1
+01:08:00.041 --> 01:08:05.279
+<v Allyson Santana>variável faz. Ela coleta uma informação,
+lembra? Variável coleta informação,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/547-2
+01:08:05.279 --> 01:08:09.972
+<v Allyson Santana>variável coleta informação.
+Então ele vai trazer para mim o que esse</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/547-3
+01:08:09.972 --> 01:08:11.536
+<v Allyson Santana>cookie aqui tem lá, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/548-0
+01:08:11.856 --> 01:08:15.718
+<v Allyson Santana>O que é que esse cookie tem?
+Ele tem um número XXX12345.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/548-1
+01:08:15.718 --> 01:08:20.866
+<v Allyson Santana>Então ele vai trazer para mim essa
+informação. Beleza? Aí ele não tem nada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/548-2
+01:08:20.866 --> 01:08:24.253
+<v Allyson Santana>Ele vai voltar no define.
+Então ele não tem nada.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/548-3
+01:08:24.253 --> 01:08:29.536
+<v Allyson Santana>Ou ele está errado ou não tem nada.
+Beleza? Ah, eu vou criar uma variável de.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/549-0
+01:08:30.816 --> 01:08:34.706
+<v Allyson Santana>Visibilidade do elemento,
+quer saber quando o elemento X for? Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/549-1
+01:08:34.706 --> 01:08:37.863
+<v Allyson Santana>vamos coletar a informação para poder
+criar a variável.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/549-2
+01:08:37.863 --> 01:08:42.260
+<v Allyson Santana>Eu quero uma variável de camada de dados,
+vocês já estão mais familiarizados.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/549-3
+01:08:42.260 --> 01:08:46.656
+<v Allyson Santana>Aí aqui a gente vai colocar o caminho da
+camada de dados, então o e-commerce.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/550-0
+01:08:47.616 --> 01:08:55.296
+<v Allyson Santana>ponto sei lá qualquer coisa tá vou criar
+uma variável de</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/551-0
+01:08:56.416 --> 01:08:57.856
+<v Allyson Santana>Permanente, cadê aqui a permanente?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/552-0
+01:08:59.536 --> 01:09:00.656
+<v Allyson Santana>aqui a variável by money</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/553-0
+01:09:02.016 --> 01:09:06.907
+<v Allyson Santana>Quando eu falo da variável permanente é
+porque sempre vai ser o valor que está</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/553-1
+01:09:06.907 --> 01:09:07.216
+<v Allyson Santana>aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/554-0
+01:09:09.616 --> 01:09:14.272
+<v Allyson Santana>Eu posso dizer que isso aqui vai ser KKK
+ou eu posso dizer que isso aqui vai ser o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/554-1
+01:09:14.272 --> 01:09:14.496
+<v Allyson Santana>meu?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/555-0
+01:09:15.696 --> 01:09:16.256
+<v Allyson Santana>Beat best.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/556-0
+01:09:17.696 --> 01:09:20.816
+<v Allyson Santana>Sempre a minha variável vai ser o valor
+que está aqui.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/557-0
+01:09:22.256 --> 01:09:25.193
+<v Allyson Santana>Então, qual o intuito de eu fazer isso?
+Não tem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/557-1
+01:09:25.193 --> 01:09:29.687
+<v Allyson Santana>Geralmente a gente passa o valor dessa
+variável quando a gente vai chumbar</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/557-2
+01:09:29.687 --> 01:09:32.623
+<v Allyson Santana>alguma coisa.
+A gente quer que seja sempre isso.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/557-3
+01:09:32.623 --> 01:09:35.500
+<v Allyson Santana>Se eu coloco uma variável dentro de outra
+aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/557-4
+01:09:35.500 --> 01:09:38.016
+<v Allyson Santana>para essa situação de variável permanente.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/558-0
+01:09:38.736 --> 01:09:42.083
+<v Allyson Santana>Concorda comigo que pra onde eu vou
+colocar essa variável permanente que eu</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/558-1
+01:09:42.083 --> 01:09:44.416
+<v Allyson Santana>estou criando,
+não era mais viável pegar isso aqui e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/558-2
+01:09:44.416 --> 01:09:45.296
+<v Allyson Santana>colocar logo direto?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/559-0
+01:09:46.576 --> 01:09:49.285
+<v Allyson Santana>Então,
+bastante atenção no que vocês forem criar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/559-1
+01:09:49.285 --> 01:09:51.777
+<v Allyson Santana>Um ponto importante em variáveis é que
+vocês,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/559-2
+01:09:51.777 --> 01:09:54.486
+<v Allyson Santana>independente da variável que vocês estão
+criando,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/559-3
+01:09:54.486 --> 01:09:57.736
+<v Allyson Santana>vou pegar um aqui que eu nem sei o que é,
+numero aleatório.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/560-0
+01:10:01.216 --> 01:10:02.336
+<v Allyson Santana>I said.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/561-0
+01:10:06.576 --> 01:10:13.781
+<v Allyson Santana>vai existir isso aqui ó valor do formato
+O que é isso eu quero dizer ele vai</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/561-1
+01:10:13.781 --> 01:10:19.302
+<v Allyson Santana>trazer para mim a minha URL completa
+certo www.123456.com.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/561-2
+01:10:19.302 --> 01:10:22.576
+<v Allyson Santana>br Beleza beleza eu quero que o que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/562-0
+01:10:22.656 --> 01:10:27.057
+<v Allyson Santana>A minha variável, o que a variável faz?
+Ela coleta. Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/562-1
+01:10:27.057 --> 01:10:31.831
+<v Allyson Santana>o que a minha variável coletar?
+Eu preciso que ela altere para,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/562-2
+01:10:31.831 --> 01:10:38.096
+<v Allyson Santana>aí eu vou dizer, maiúsculas ou minúsculas.
+Eu preciso que ela converta para número.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/563-0
+01:10:39.136 --> 01:10:39.296
+<v Allyson Santana>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/564-0
+01:10:40.336 --> 01:10:44.316
+<v Allyson Santana>Eu preciso que ela traga,
+se for alguma coisa nu,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/564-1
+01:10:44.316 --> 01:10:49.330
+<v Allyson Santana>ela converta em vazio, por exemplo.
+Eu não quero ver o número,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/564-2
+01:10:49.330 --> 01:10:52.912
+<v Allyson Santana>não quero ver o nome nu,
+eu quero ver vazio.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/564-3
+01:10:52.912 --> 01:10:55.936
+<v Allyson Santana>Converter o define se o que eu trouxe.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/565-0
+01:10:56.816 --> 01:11:00.546
+<v Allyson Santana>Lembra que eu falei agora há pouco?
+Se tem a informação no cookie,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/565-1
+01:11:00.546 --> 01:11:03.664
+<v Allyson Santana>ele vai trazer o que tem. Se não tem,
+vai vir undefine.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/565-2
+01:11:03.664 --> 01:11:07.393
+<v Allyson Santana>Então se eu não quero ver undefine,
+eu quero que traga aqui vazio.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/565-3
+01:11:07.393 --> 01:11:08.896
+<v Allyson Santana>Eu quero que traga não tem.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/567-0
+01:11:11.096 --> 01:11:13.208
+<v Allyson Santana>Beleza?
+Então isso aqui vocês vão ver</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/567-1
+01:11:13.208 --> 01:11:17.319
+<v Allyson Santana>praticamente todas as variáveis,
+então bastante atenção quando aqui varia</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/567-2
+01:11:17.319 --> 01:11:18.096
+<v Allyson Santana>isso aqui, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/568-0
+01:11:20.656 --> 01:11:21.616
+<v Allyson Santana>Alguma dúvida pessoal?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/569-0
+01:11:25.296 --> 01:11:25.696
+<v Allyson Santana>Things.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/570-0
+01:11:25.696 --> 01:11:25.896
+<v Cau&#227; Amaral>No.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/571-0
+01:11:27.216 --> 01:11:30.096
+<v Allyson Santana>Então aqui a gente vai ter os modelos de
+variáveis, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/572-0
+01:11:31.136 --> 01:11:36.155
+<v Allyson Santana>e personalizadas e aqui as variáveis
+incorporadas. Beleza? Aí aqui,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/572-1
+01:11:36.155 --> 01:11:39.477
+<v Allyson Santana>estamos acabando,
+vamos ver sobre as pastas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/572-2
+01:11:39.477 --> 01:11:42.576
+<v Allyson Santana>Uma pasta a gente não tem muito o que ver.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/573-0
+01:11:43.856 --> 01:11:45.696
+<v Allyson Santana>A pasta é a questão organizacional.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/574-0
+01:11:46.696 --> 01:11:51.154
+<v Allyson Santana>Pra você manter uma organização dentro do
+seu container. Eu pedi para os meninos,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/574-1
+01:11:51.154 --> 01:11:54.089
+<v Allyson Santana>sempre que estarem dentro de um container
+de cliente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/574-2
+01:11:54.089 --> 01:11:56.481
+<v Allyson Santana>a gente criar uma pasta para a Lima,
+LCGBR.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/574-3
+01:11:56.481 --> 01:12:00.775
+<v Allyson Santana>Porque tudo que estiver dentro dela,
+a gente vai saber que foi a implementação</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/574-4
+01:12:00.775 --> 01:12:01.536
+<v Allyson Santana>do nosso time.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/575-0
+01:12:01.776 --> 01:12:06.605
+<v Allyson Santana>da nossa empresa, da galera da Lima.
+Se foi alguém que veio de outro projeto e</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/575-1
+01:12:06.605 --> 01:12:09.722
+<v Allyson Santana>implementou,
+aí é mais que a gente vai ter que ver</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/575-2
+01:12:09.722 --> 01:12:14.000
+<v Allyson Santana>como é que vai fazer para achar.
+Mas o ideal é que a gente tenha essa</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/575-3
+01:12:14.000 --> 01:12:17.056
+<v Allyson Santana>organização com o que foi implementado
+pela Lima.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/576-0
+01:12:17.856 --> 01:12:20.641
+<v Allyson Santana>Beleza? Ah,
+o que foi implementado pela Lima pode ser</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/576-1
+01:12:20.641 --> 01:12:24.611
+<v Allyson Santana>utilizado por outra agência? Pode.
+Isso significa que a gente é bom no que a</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/576-2
+01:12:24.611 --> 01:12:28.736
+<v Allyson Santana>gente está fazendo e que os caras estão
+utilizando o que a gente criou. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/578-0
+01:12:30.896 --> 01:12:32.016
+<v Allyson Santana>Modelos.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/577-0
+01:12:30.976 --> 01:12:31.536
+<v Cau&#227; Amaral>Beleza.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/579-0
+01:12:33.056 --> 01:12:36.726
+<v Allyson Santana>Em modelos gente,
+em modelos vai ter aqui tudo que você</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/579-1
+01:12:36.726 --> 01:12:40.330
+<v Allyson Santana>colocou como modelo.
+Então nada eu queria como modelo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/579-2
+01:12:40.330 --> 01:12:45.441
+<v Allyson Santana>Lembra aqui em tags que eu disse para
+vocês que vocês conseguem utilizar tudo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/579-3
+01:12:45.441 --> 01:12:49.176
+<v Allyson Santana>que está aqui?
+Tudo isso aqui é um chamado, é um modelo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/580-0
+01:12:49.896 --> 01:12:54.050
+<v Allyson Santana>O que está aqui dentro da galeria é um
+modelo. E não só tem isso, tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/580-1
+01:12:54.050 --> 01:12:55.296
+<v Allyson Santana>Tem muito mais coisa.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/581-0
+01:12:56.496 --> 01:12:59.136
+<v Allyson Santana>Ohh, tem muita mais coisa,
+eu vou dar com um negócio em cima.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/582-0
+01:13:03.376 --> 01:13:07.915
+<v Allyson Santana>Tem uma porrada de coisa criada por cima
+raiva, beleza? Então,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/582-1
+01:13:07.915 --> 01:13:13.318
+<v Allyson Santana>sempre que vocês criarem alguma coisa,
+podem ter ciência que se for de uma</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/582-2
+01:13:13.318 --> 01:13:18.576
+<v Allyson Santana>biblioteca, se não estiver disponível,
+se não for que está aqui em cima,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/583-0
+01:13:19.376 --> 01:13:23.321
+<v Allyson Santana>vai ser o que está aqui embaixo,
+não sendo HTML personalizado,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/583-1
+01:13:23.321 --> 01:13:25.136
+<v Allyson Santana>ele vai entrar com um modelo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/584-0
+01:13:27.576 --> 01:13:30.531
+<v Allyson Santana>Beleza? Então,
+como eu adicionei no teste ali,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/584-1
+01:13:30.531 --> 01:13:34.176
+<v Allyson Santana>eu adicionei uma tag do meta.
+Ele veio pra cá. Belezinha?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/585-0
+01:13:37.616 --> 01:13:38.416
+<v Allyson Santana>Wandura, pessoal.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/588-0
+01:13:41.496 --> 01:13:45.512
+<v Allyson Santana>Beleza, então, bora lá.
+Então a gente falou aqui sobre tags,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/586-0
+01:13:41.536 --> 01:13:41.856
+<v Cau&#227; Amaral>No.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/587-0
+01:13:42.096 --> 01:13:42.576
+<v Karlla Lana>Não.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/588-1
+01:13:45.512 --> 01:13:48.540
+<v Allyson Santana>acionadores, variáveis,
+falamos sobre partes,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/588-2
+01:13:48.540 --> 01:13:51.832
+<v Allyson Santana>falamos sobre modelos e falamos sobre as
+versões.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/588-3
+01:13:51.832 --> 01:13:56.176
+<v Allyson Santana>Quando a gente publica uma versão,
+o histórico de versão, beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/589-0
+01:13:59.776 --> 01:14:04.016
+<v Allyson Santana>aí aqui a gente tem alguns avisozinhos tá
+primeiro de tudo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/590-0
+01:14:05.136 --> 01:14:11.293
+<v Allyson Santana>Sempre criar ou editar um workspace,
+prestar atenção no que já existe lá.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/590-1
+01:14:11.293 --> 01:14:16.535
+<v Allyson Santana>Existem implementações a serem enviadas,
+não se trabalha nele,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/590-2
+01:14:16.535 --> 01:14:21.776
+<v Allyson Santana>antes que seja comunicado para a pessoa
+que fez as alterações.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/591-0
+01:14:23.536 --> 01:14:27.725
+<v Allyson Santana>Beleza? Isso já deu problema,
+a gente já teve problema com o cliente,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/591-1
+01:14:27.725 --> 01:14:31.914
+<v Allyson Santana>tá? Onde a gente subiu coisa,
+onde o cliente subiu coisa na alteração</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/591-2
+01:14:31.914 --> 01:14:35.565
+<v Allyson Santana>que a gente estava,
+as alterações que a gente estava fazendo</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/591-3
+01:14:35.565 --> 01:14:38.736
+<v Allyson Santana>não estavam prontas,
+então bastante atenção. Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/592-0
+01:14:39.456 --> 01:14:42.515
+<v Allyson Santana>Antes de subir em produção,
+testar no preview,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/592-1
+01:14:42.515 --> 01:14:44.336
+<v Allyson Santana>testar no modo visualização.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/593-0
+01:14:45.616 --> 01:14:46.016
+<v Allyson Santana>Okay.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/594-0
+01:14:47.936 --> 01:14:52.736
+<v Allyson Santana>Confere o resultado no G4 no DebugView,
+no que for para G4</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/595-0
+01:14:53.936 --> 01:14:59.973
+<v Allyson Santana>tá existe uma opção dentro do G4 lá na
+propriedade lá que vocês conseguem o que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/595-1
+01:14:59.973 --> 01:15:06.085
+<v Allyson Santana>estão fazendo em modo debug no GTM vai
+chegar no modo debug no G4 chega atrasado</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/595-2
+01:15:06.085 --> 01:15:07.216
+<v Allyson Santana>chega mas chega</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/596-0
+01:15:08.456 --> 01:15:08.976
+<v Allyson Santana>Beleza?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/597-0
+01:15:10.336 --> 01:15:15.123
+<v Allyson Santana>Enviar e nomear a versão com a descrição
+clara. É aquilo que eu falei lá,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/597-1
+01:15:15.123 --> 01:15:19.586
+<v Allyson Santana>colocar lá o nome da versão,
+colocar uma descriçãozinha breve do que</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/597-2
+01:15:19.586 --> 01:15:23.143
+<v Allyson Santana>está sendo feito. Beleza?
+E nunca esqueci de publicar.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/597-3
+01:15:23.143 --> 01:15:25.536
+<v Allyson Santana>O que tem de container com versão sem</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/598-0
+01:15:25.856 --> 01:15:30.104
+<v Allyson Santana>publicação não é brincadeira tem
+publicação de seis meses atrás se o</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/598-1
+01:15:30.104 --> 01:15:35.214
+<v Allyson Santana>pessoal tiver esperando o que ia de seis
+meses atrás para subir para salvar alguém</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/598-2
+01:15:35.214 --> 01:15:40.139
+<v Allyson Santana>Tem uma galera morta aí beleza então pode
+ter atenção no que vocês subirem anão</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/598-3
+01:15:40.139 --> 01:15:42.416
+<v Allyson Santana>vamos subir hoje porque é sexta-feira</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/599-0
+01:15:42.736 --> 01:15:45.452
+<v Allyson Santana>Ótimo,
+bota um aviso para subir na segunda.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/599-1
+01:15:45.452 --> 01:15:50.390
+<v Allyson Santana>Sexta-feira não é dia de se publicar nada,
+anão ser que seja o cliente que diga</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/599-2
+01:15:50.390 --> 01:15:54.279
+<v Allyson Santana>assim, precisamos disso hoje.
+Sexta-feira não se publica nada,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/599-3
+01:15:54.279 --> 01:15:58.846
+<v Allyson Santana>porque você já ouviu falar que
+sexta-feira não se faz depois de nada, né?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/599-4
+01:15:58.846 --> 01:15:59.216
+<v Allyson Santana>Então.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/600-0
+01:15:59.696 --> 01:16:04.623
+<v Allyson Santana>também a gente aqui no Pub Canata. Beleza?
+Vamos preservar o final de semana,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/600-1
+01:16:04.623 --> 01:16:08.096
+<v Allyson Santana>vamos preservar a chegada na
+segunda-feira, tranquilo.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/601-0
+01:16:09.056 --> 01:16:10.576
+<v Allyson Santana>Belezinha? Alguma dúvida?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/602-0
+01:16:12.416 --> 01:16:12.656
+<v Cau&#227; Amaral>Yeah.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/603-0
+01:16:14.656 --> 01:16:18.525
+<v Allyson Santana>Maravilha! Se não temos dúvidas,
+então temos dívidas.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/603-1
+01:16:18.525 --> 01:16:23.611
+<v Allyson Santana>Tirem um print dessa tela, tá?
+A gente vai ficar com um exercíciozinho</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/603-2
+01:16:23.611 --> 01:16:28.053
+<v Allyson Santana>aí para a próxima aula, beleza?
+Antes da próxima, na verdade,</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/603-3
+01:16:28.053 --> 01:16:32.136
+<v Allyson Santana>eu preciso que vocês me mandem isso aí
+antes da próxima.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/604-0
+01:16:32.656 --> 01:16:34.256
+<v Allyson Santana>E eu vou dar uma olhada no que vocês
+fizeram.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/605-0
+01:16:36.096 --> 01:16:36.496
+<v Allyson Santana>Got it.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/606-0
+01:16:37.536 --> 01:16:38.336
+<v Allyson Santana>Tirar o print.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/607-0
+01:16:39.736 --> 01:16:40.096
+<v Cau&#227; Amaral>Mhm.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/608-0
+01:16:40.256 --> 01:16:40.816
+<v Karlla Lana>Sim.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/609-0
+01:16:40.896 --> 01:16:41.456
+<v Allyson Santana>Sure.</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/610-0
+01:16:42.736 --> 01:16:44.416
+<v Allyson Santana>Maravilha!</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/611-0
+01:16:45.536 --> 01:16:49.136
+<v Allyson Santana>Então, vou parar aqui a gravação agora,
+tá?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/612-0
+01:16:50.656 --> 01:16:51.536
+<v Allyson Santana>Para que?</v>
+
+24eb19b5-406b-46f8-bb41-f6d47b4875cf/613-0
+01:16:54.416 --> 01:16:55.136
+<v Allyson Santana>E.</v>
